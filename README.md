@@ -46,7 +46,7 @@ The release includes `BUILD-MANIFEST.json`, `VALIDATION.json`, `SHA256SUMS.txt`,
 | --- | --- |
 | Story | All 45 story chunks: 7,511 dialogue rows, 71 scene captions, and the chunk-66 demo scene |
 | Library | 330 robots, 413 characters and 52 glossary entries; 4,995 translated fields |
-| Menu and names | 5,521 menu/name fields and 2,362 executable UI fields |
+| Menu and names | Thousands of pilot, mech, weapon, menu and executable UI fields, with the additional label/name fixes listed below |
 | Strategy Q&A | 102 pages and 264 chapter/keyword fields |
 | Scenario Chart | 131 titles and summaries, 128 episode labels and five control hints |
 | Mission conditions | 60 distinct victory, defeat and Challenge texts at 114 occurrences across 39 modules |

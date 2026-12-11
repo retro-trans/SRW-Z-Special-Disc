@@ -20,6 +20,19 @@ Promote the exact diagnostic v0.3.54 image without changing any game bytes. Targ
 
 ## Publication gates
 
-Publish only after source audit, both patch round trips, local Automatic cases, exact draft asset verification and working community link. After publication, verify public assets and all three cases through the live catalog. Runtime receipts remain under ignored `work/cache/publication/`; release artifacts under `work/output/release-v0.9.0/`.
+Publish only after source audit, both patch round trips, local Automatic cases, exact draft asset verification and working community link. After publication, require the live manifest to exactly match the validated package and rerun both binary patch routes with live downloads. The already verified CHD conversion maps to the same original-image route; record that coverage separately rather than repeat unchanged container conversion. Runtime receipts remain under ignored `work/cache/publication/`; release artifacts under `work/output/release-v0.9.0/`.
 
 The confirmed community invite from v0.3.20, https://discord.gg/nZBZfTDfCP, was verified through Discord's invite API on 2026-12-11. It identifies the Retro translation community. The outdated README invite was replaced.
+
+## Completed package verification
+
+Official Retro Trans tooling at commit `280b7c488ea8598f7f2665b3631787dc3d6bb925` encoded and fully reconstructed both routes. Source/target hashes, post-build input hashes, canonical metadata and checksums passed.
+
+- `SRWZ-SP-English-v0.9.0.xdelta`: 46622612 bytes, SHA-256 `46ed1170cc069b0756b469d0d4d664b5d620a3a169aa8a4f69fcd7a24b498976`.
+- `SRWZ-SP-English-v0.3.20-to-v0.9.0.xdelta`: 24007254 bytes, SHA-256 `59c33ef658ad523120967f2814f6ae09b0ddfd4d7cfa90fc7dafc76a9d26e35c`.
+
+Both outputs match the hardware-tested SHA-256 above. Target SHA-1 alias: `bfdbd7effa95bbc56781882be121e4e20bef92a6`. The original and v0.3.20 SHA-1 aliases agree with their previously published identities.
+
+## Automatic prepublication results
+
+All three staged cases passed through the actual Automatic backend: original logical ISO/BIN, exact public v0.3.20 ISO, and the clean single MODE1/2048-track CHD. Each was recognized, selected the expected direct patch, applied and verified the target SHA-256/size. Historical catalog identities were preserved. Receipt: `work/cache/publication/automatic-0.9.0-staged.json`. The CHD case exercised extraction as well as patching.

@@ -1,6 +1,14 @@
 # Special Disc tools
 
-## Current build: 0.2.24
+## Public release: 0.9.0
+
+The release packages the hardware-tested v0.3.54 image unchanged. See
+`docs/BUILD_0.9.0.md` and `docs/PUBLISHING.md`. Use
+`prepare_release_0_9_0.py` for canonical release assets and
+`verify_release_0_9_0.py` for Automatic route verification.
+The startup regression tests require Unicorn 2.1.4.
+
+## Historical non-story pipeline: 0.2.24
 
 Use Python 3.11+ with the dependencies below. Run each tool without `--write`
 first and inspect its samples. `--write` saves targets/reports or, for the

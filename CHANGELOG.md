@@ -7,6 +7,7 @@
 - Include the Library boundary fix, Back Log scrolling and Bazaar popup fixes, title subtitle cleanup, Library heading alignment, weapon/skill labels and name corrections developed since public v0.3.20.
 - [Real PS2 testing](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7624752241) confirms title/menu startup, Library, Theater, Battle Viewer, Extra Stage/story mode, Link Data, saving/loading and battle animations. A full playthrough and broader editorial review remain outstanding.
 - Provide a clean Japanese disc patch and a direct upgrade from the exact public v0.3.20 image, with Retro Trans Automatic manifests and validation. Existing diagnostic v0.3.54 users already have the same game image.
+- Verify both complete patch reconstructions and actual Retro Trans Automatic recognition/application for original ISO/BIN, public v0.3.20 ISO and the clean supported CHD container; all outputs match the hardware-tested image.
 
 ## 0.3.54 — 2026-12-11 (startup save-size placeholder repair)
 
