@@ -1,0 +1,317 @@
+{
+  "version": "0.3.25",
+  "base": "0.3.24",
+  "base_members": {
+    "SLPS_259.20": "4d9141769f763ae0c07043521f7bfb3dec2efad3af1730ed7e6d0f3bf4e532a3",
+    "DATA/VT1.BIN": "b63d89f62fdfc0718161192f67abd19da8b987f0a2df5f8e0b240c3ffb952b94",
+    "DATA/STAGE.BIN": "6d192bf9763724e4fe88c68eb8bf701b360d82a2e1351c8cca503e3c05fd9077",
+    "HEDBDY/HB.BIN": "56fd5c03366094a87e07506a807e05c6e89e3834580c316540d1db422dfb4587",
+    "MAP/MAPMODEL.BIN": "3f92e77f079d03fc652c953b368f63b3dedb229db7b3336958f3479e03a6bd7c",
+    "DATA/MTVZKNRT.BIN": "e0546896995b2e580cbec1a44fd4002e72860152bd4824c61b1f7cc2af88d45b",
+    "DATA/MTVZKNPT.BIN": "725c5c2fe69320188a5545d243837f0c3c354d8c6ca3f564febb81b7129b57aa",
+    "DATA/MTVZKNKW.BIN": "ec425a21d0be27847129f97b4ba412a9d07e73ee881caadb8b4170eca60c169c"
+  },
+  "library": [
+    {
+      "id": "RT/176/DSCR",
+      "set": "RT",
+      "record": 176,
+      "tag": "DSCR",
+      "source_sha256": "7f4805441b59a29303ecfbef15aafaa7ac76b4411ce6d0aa8416b52b955b49f4",
+      "text": " A mainstay mobile suit of the Space Revolutionary\nArmy, this is Lancerow Darwell's personal unit.\n It differs from standard units in appearance by\nway of the two composite communication antennas\nfitted to the back of its head and its ivory paint\nscheme.\n Combined with Lancerow's own skill, it delivers\nperformance approaching that of a Gundam-type\nunit. In its first battle against the Gundam Double\nX, it overwhelmed Garrod in every respect - melee\ncombat, shooting accuracy, and mobility alike.",
+      "before_sha256": "c7e672fd74313605200a71a1da283410e3b428e6d4d2b43ba0fe8e8ce5affebb"
+    },
+    {
+      "id": "RT/176/DSC2",
+      "set": "RT",
+      "record": 176,
+      "tag": "DSC2",
+      "source_sha256": "7f4805441b59a29303ecfbef15aafaa7ac76b4411ce6d0aa8416b52b955b49f4",
+      "text": " A mainstay mobile suit of the Space Revolutionary\nArmy, this is Lancerow Darwell's personal unit.\n It differs from standard units in appearance by\nway of the two composite communication antennas\nfitted to the back of its head and its ivory paint\nscheme.\n Combined with Lancerow's own skill, it delivers\nperformance approaching that of a Gundam-type\nunit. In its first battle against the Gundam Double\nX, it overwhelmed Garrod in every respect - melee\ncombat, shooting accuracy, and mobility alike.",
+      "before_sha256": "c7e672fd74313605200a71a1da283410e3b428e6d4d2b43ba0fe8e8ce5affebb"
+    },
+    {
+      "id": "PT/203/DSCR",
+      "set": "PT",
+      "record": 203,
+      "tag": "DSCR",
+      "source_sha256": "c3b489cca283cd673d37ba4e21af921fac833aecda9a57606c6fb3505ba22a24",
+      "text": " Lancerow Darwell is the\ncaptain of the Space\nRevolutionary Army's\ntraining battalion, with\nthe rank of colonel. He is\n34 years old. During the\n7th Space War, he was a\nNewtype who fought\nevenly with Jamil, but\nafter the war ended, he\nlost that ability. Even 15\nyears later, he remains\nwith the Revolutionary\nArmy and is highly\nfavored by President\nSeidel. However, he is\naware that this is\nbecause, as a former\nNewtype, he holds value\nto the populace as a\nsymbol of the future and\nto the military as a\nmeans to boost morale.\nEven without his Newtype\npowers, his mobile suit\npiloting skills are\ntop-notch. When he\nclashed with Garrod, who\nwent to space for Tiffa,\nhe overwhelmed him with\nease, as if twisting a\nbaby's arm. Eventually, he\nlearned that Jamil was\nfighting to protect\nNewtypes, came to\nunderstand his actions,\nand lent aid to Jamil and\nhis group when they were\nstruggling against the\nFrost brothers.",
+      "before_sha256": "7548ca79ef50268d18be7c976eb95e36622a9f0bf763e7d92a7b82fbc8b41ced"
+    }
+  ],
+  "stage": [
+    {
+      "id": "c07_02280",
+      "chunk": 7,
+      "offset": 8804,
+      "capacity": 92,
+      "before_sha256": "b092e749839a94d0a43d23d3b9a6801847300132e4f9aa22958927c5f3b5c59d",
+      "pointer_sites": [
+        1536
+      ],
+      "text": "Garrod\n「It'll still take time to connect\n$c's warship to\nYapan's Ceiling.」",
+      "kind": "dialogue"
+    },
+    {
+      "id": "squad/noir7",
+      "chunk": 11,
+      "offset": 43614,
+      "capacity": 11,
+      "before_sha256": "27cc3649e63f85b5a1958e3fee6517d72e9c4f23c6c1b497fe4e82b085d6001a",
+      "pointer_sites": [
+        17548,
+        17580,
+        17612,
+        17644,
+        17676,
+        17708,
+        17740,
+        17804,
+        17836,
+        17868,
+        17900,
+        17932,
+        17964,
+        17996
+      ],
+      "text": "Noir 7",
+      "kind": "squad"
+    }
+  ],
+  "terrain": [
+    {
+      "chunk": 15,
+      "decoded_sha256": "075fa5a025a2e62109621b3e0603a382eb39ae2b42ee680ea53a082c91a185ec",
+      "fields": [
+        {
+          "offset": 2656,
+          "before_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e"
+        },
+        {
+          "offset": 2796,
+          "before_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e"
+        }
+      ],
+      "literal_sites": [
+        4932523
+      ],
+      "literal_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e",
+      "text": "Arid"
+    },
+    {
+      "chunk": 16,
+      "decoded_sha256": "93b0dc2e9502da603f8448a3dcf3ca3d72d949ceafba51f5c37048116447007c",
+      "fields": [
+        {
+          "offset": 2288,
+          "before_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e"
+        },
+        {
+          "offset": 2372,
+          "before_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e"
+        }
+      ],
+      "literal_sites": [
+        5579189
+      ],
+      "literal_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e",
+      "text": "Arid"
+    },
+    {
+      "chunk": 17,
+      "decoded_sha256": "e65070844dc065fa5c49af867434191b9e4b8d7a140d7035ab8d3e33f5a3e00f",
+      "fields": [
+        {
+          "offset": 1680,
+          "before_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e"
+        },
+        {
+          "offset": 1764,
+          "before_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e"
+        }
+      ],
+      "literal_sites": [
+        6029598
+      ],
+      "literal_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e",
+      "text": "Arid"
+    },
+    {
+      "chunk": 22,
+      "decoded_sha256": "3b19281f1c5ad97aba286f420ccd5003cdf2f9744bd523629892bf97e1f6d02a",
+      "fields": [
+        {
+          "offset": 2312,
+          "before_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e"
+        },
+        {
+          "offset": 2592,
+          "before_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e"
+        }
+      ],
+      "literal_sites": [
+        8715875
+      ],
+      "literal_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e",
+      "text": "Arid"
+    },
+    {
+      "chunk": 28,
+      "decoded_sha256": "948e34007e917f3e94c1e62f0bf9daa9c9b908c5f9655e8d499765d50d7acbc3",
+      "fields": [
+        {
+          "offset": 2396,
+          "before_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e"
+        },
+        {
+          "offset": 2452,
+          "before_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e"
+        }
+      ],
+      "literal_sites": [
+        11476708
+      ],
+      "literal_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e",
+      "text": "Arid"
+    },
+    {
+      "chunk": 37,
+      "decoded_sha256": "5772e107830c0f77ad6ab9dd56a0a5cb278edbe23334ce5da863814506e3e543",
+      "fields": [
+        {
+          "offset": 1808,
+          "before_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e"
+        },
+        {
+          "offset": 1836,
+          "before_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e"
+        }
+      ],
+      "literal_sites": [
+        15025522
+      ],
+      "literal_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e",
+      "text": "Arid"
+    },
+    {
+      "chunk": 46,
+      "decoded_sha256": "8bde234964196761a652ff71feb1d2117d6302ba06481fe6ef858d4a5fd9e5b4",
+      "fields": [
+        {
+          "offset": 2728,
+          "before_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e"
+        }
+      ],
+      "literal_sites": [
+        19198544
+      ],
+      "literal_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e",
+      "text": "Arid"
+    },
+    {
+      "chunk": 47,
+      "decoded_sha256": "2316cbc6d43d88c74820463d3a11af4d948c8e88766a285777c53a02c06f1e41",
+      "fields": [
+        {
+          "offset": 3452,
+          "before_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e"
+        }
+      ],
+      "literal_sites": [
+        19645804
+      ],
+      "literal_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e",
+      "text": "Arid"
+    },
+    {
+      "chunk": 48,
+      "decoded_sha256": "037bb4272671f1e6f4237b1a4ab6a682786b753d416e6edff9405a2727b8cf97",
+      "fields": [
+        {
+          "offset": 3452,
+          "before_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e"
+        }
+      ],
+      "literal_sites": [
+        19957980
+      ],
+      "literal_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e",
+      "text": "Arid"
+    },
+    {
+      "chunk": 69,
+      "decoded_sha256": "a6501ac3bdc0964d68b8333b0da2a05c13a03de19ddea2080e51bd912c561594",
+      "fields": [
+        {
+          "offset": 3424,
+          "before_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e"
+        },
+        {
+          "offset": 3452,
+          "before_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e"
+        },
+        {
+          "offset": 3480,
+          "before_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e"
+        }
+      ],
+      "literal_sites": [
+        31004018
+      ],
+      "literal_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e",
+      "text": "Arid"
+    },
+    {
+      "chunk": 74,
+      "decoded_sha256": "ec4439d14a1f841500cbd0601a4d93579dd4c8dae03bec297c9bd1d42f27805d",
+      "fields": [
+        {
+          "offset": 1452,
+          "before_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e"
+        },
+        {
+          "offset": 1508,
+          "before_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e"
+        }
+      ],
+      "literal_sites": [
+        34034524
+      ],
+      "literal_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e",
+      "text": "Arid"
+    },
+    {
+      "chunk": 79,
+      "decoded_sha256": "a8445063acd4557c8a7477f6d7c6fa4cdce22a41f1de608f00c7787f4bf013a4",
+      "fields": [
+        {
+          "offset": 1408,
+          "before_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e"
+        }
+      ],
+      "literal_sites": [
+        36700300
+      ],
+      "literal_sha256": "467b09c9a7561db41322f97d0df180f9ca4c7c08c4e6148312857414e277ed0e",
+      "text": "Arid"
+    }
+  ],
+  "subtitle": {
+    "decoded_sha256": "4f970dbc836528eb70231b10a0d424c36652177dd9a52ca55b59fd596b3deb45",
+    "clear_boxes": [
+      [
+        354,
+        0,
+        506,
+        29
+      ],
+      [
+        356,
+        31,
+        479,
+        62
+      ]
+    ]
+  }
+}

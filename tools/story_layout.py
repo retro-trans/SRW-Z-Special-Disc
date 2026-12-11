@@ -35,6 +35,9 @@ _W = (ROOT/'work/cache/english-runtime/english.elf').read_bytes()[CAVE_FILE+0x78
 
 
 def px(s):
+    # Squad-name substitution is rendered in native full-width cells. Reserve
+    # ten cells for a renamed squad instead of measuring the two-byte token.
+    s = s.replace('$c', '　'*10)
     return sum(_W[CHARS.index(ord(c))]+2 if ord(c) in CHARS else 13 if c == ' ' else 24 for c in s)
 
 

@@ -1,0 +1,134 @@
+{
+  "labels": [
+    {
+      "id": "ignore-size",
+      "text": "Ignore Size",
+      "meaning": "Ignore Size",
+      "capacity": 16,
+      "width": 116,
+      "source_sha256": "46a892c5c4486792c6a61bc64e64161b0db4d2e0a9eb6599d5f6be9d78047335",
+      "pairs": [
+        [
+          3912340,
+          3912352
+        ],
+        [
+          3912360,
+          3912368
+        ],
+        [
+          3912376,
+          3912384
+        ],
+        [
+          null,
+          3912392
+        ]
+      ]
+    },
+    {
+      "id": "barrier-pierce",
+      "text": "Pierce",
+      "meaning": "Barrier Pierce",
+      "capacity": 12,
+      "width": 61,
+      "source_sha256": "ace91d06a7b9e42968332e840520554dfd5ba7a7cf60cb36ef6e3e3e58759caf",
+      "pairs": [
+        [
+          3912440,
+          3912444
+        ],
+        [
+          3912448,
+          3912456
+        ],
+        [
+          null,
+          3912468
+        ]
+      ]
+    }
+  ],
+  "patches": [
+    {
+      "va": "0x3bb2a0",
+      "offset": 2866208,
+      "before": 876827779,
+      "after": 876832585
+    },
+    {
+      "va": "0x3bb294",
+      "offset": 2866196,
+      "before": 1006781315,
+      "after": 1006792558
+    },
+    {
+      "va": "0x3bb2b0",
+      "offset": 2866224,
+      "before": 876829059,
+      "after": 876832114
+    },
+    {
+      "va": "0x3bb2a8",
+      "offset": 2866216,
+      "before": 1006822037,
+      "after": 1006785312
+    },
+    {
+      "va": "0x3bb2c0",
+      "offset": 2866240,
+      "before": 876852112,
+      "after": 876837481
+    },
+    {
+      "va": "0x3bb2b8",
+      "offset": 2866232,
+      "before": 1006810006,
+      "after": 1006764133
+    },
+    {
+      "va": "0x3bb2c8",
+      "offset": 2866248,
+      "before": 872582030,
+      "after": 872546304
+    },
+    {
+      "va": "0x3bb2fc",
+      "offset": 2866300,
+      "before": 876900227,
+      "after": 876898640
+    },
+    {
+      "va": "0x3bb2f8",
+      "offset": 2866296,
+      "before": 1006799491,
+      "after": 1006793317
+    },
+    {
+      "va": "0x3bb308",
+      "offset": 2866312,
+      "before": 876822915,
+      "after": 876832099
+    },
+    {
+      "va": "0x3bb300",
+      "offset": 2866304,
+      "before": 1006817674,
+      "after": 1006764032
+    },
+    {
+      "va": "0x3bb314",
+      "offset": 2866324,
+      "before": 872598162,
+      "after": 872546304
+    }
+  ],
+  "code_span": [
+    3912316,
+    3912488
+  ],
+  "gameplay_flags_stores_and_buffer_addresses_unchanged": true,
+  "version": "0.3.23",
+  "reference": "SRW-Z/tools/patch_effect_strings.py",
+  "emulator": "pending"
+}

@@ -82,6 +82,12 @@ def build():
     viewer_help=ROOT/'work/translation/en/public/battle_viewer_help.json'
     if viewer_help.exists():
         overrides.update({r['id']:r['text'] for r in json.loads(viewer_help.read_text(encoding='utf-8'))['entries']})
+    pilot_fixes=ROOT/'work/translation/en/public/pilot_squad_phase.json'
+    if pilot_fixes.exists():
+        overrides.update({r['id']:r['text'] for r in json.loads(pilot_fixes.read_text(encoding='utf-8'))['pilots']})
+    schlan_fixes=ROOT/'work/translation/en/public/schlan_supreme_combo.json'
+    if schlan_fixes.exists():
+        overrides.update({r['id']:r['text'] for r in json.loads(schlan_fixes.read_text(encoding='utf-8'))['pilots']})
     references=defaultdict(list)
     for p,target in pointers(b,BBASE):
         # The name/help pool starts after battle dialogue. Words inside pilot

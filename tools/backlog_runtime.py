@@ -19,8 +19,12 @@ ported English runtime, and the width stub is hooked at 0x13B8FC. This patch:
   0x1A5640, signature-matched to the main game's 0x1A1190);
 * NOPs the two source-length terminators at 0x2263F0/0x2263F4.
 
-Six instruction words change. Every pre-image is checked; applying twice is a
-no-op. Already-converted text passes through unchanged.
+v0.3.22 also covers the scrollable view's separate copy at 0x225FD0 and
+terminator at 0x226004. The scroll widget calls 0x225F10 from 0x212B48;
+the earlier hooks cover the default display (0x20E080 -> 0x226090).
+Eight instruction words change from an unpatched input, two from v0.3.21.
+Every pre-image is checked; applying twice is a no-op. Already-converted
+text passes through unchanged.
 """
 import struct
 from sp_disc import ROOT, require, sha
@@ -34,8 +38,11 @@ DONOR_TABLE = CAVE+0x14c                          # 0x78A1BC
 CONV_WORDS = 44
 WIDTH_HOOK, WIDTH_STUB = 0x13B8FC, NEW_CAVE+(0x78BAC0-CAVE)
 COPY_HELPER = 0x1A5640
-HOOKS = {0x2263C4: 0x0C000000 | COPY_HELPER >> 2, 0x2263D8: 0x0C000000 | COPY_HELPER >> 2}
-NULS = {0x2263F0: 0xA0600330, 0x2263F4: 0xA0600120}
+# The scrollable text view (0x212B00 -> 0x225F10) has a third copy.
+# v0.3.17 only covered the default message display at 0x226090. Convert
+# the scrolling view's row too, before the common blitter at 0x225B90.
+HOOKS = {v: 0x0C000000 | COPY_HELPER >> 2 for v in (0x2263C4, 0x2263D8, 0x225FD0)}
+NULS = {0x2263F0: 0xA0600330, 0x2263F4: 0xA0600120, 0x226004: 0xA0400000}
 
 
 def jal(target):

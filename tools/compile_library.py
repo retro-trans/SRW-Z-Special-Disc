@@ -40,7 +40,9 @@ def build(exe):
             packed+=bytes((-len(packed))%16)
             offsets.append(cursor);sizes.append(len(result));chunks.append(packed);cursor+=len(packed)
         output[member]=b''.join(chunks)
-        struct.pack_into('<%dI'%count,patched,offset_at,*offsets)
+        # The loader reads offset[i+1] to size its compressed read, including
+        # the final record. Preserve neither the old EOF nor a truncated table.
+        struct.pack_into('<%dI'%(count+1),patched,offset_at,*offsets,cursor)
         struct.pack_into('<%dI'%count,patched,size_at,*sizes)
         require(len(records(output[member]))==count,'Final archive count')
         report[key]=dict(records=count,translated_fields=sum(r['set']==key for r in targets.values()),

@@ -1,0 +1,65 @@
+{
+  "version": "0.3.26",
+  "base_members": {
+    "SLPS_259.20": "cca54d8bd4ce5910e8ea73e59089a35107b2cf582bd03f7e4ab5519e3bf1fa78",
+    "DATA/MTVZKNRT.BIN": "8bc2be6bfe9f2ab427116d3d2d7dab34683407c14e0b734901e22e5f1711ef40",
+    "DATA/MTVZKNPT.BIN": "3e8eb2779320724b892930e53e853bb25fbd54325245994ee21b7ebdd0f4319b",
+    "DATA/MTVZKNKW.BIN": "ec425a21d0be27847129f97b4ba412a9d07e73ee881caadb8b4170eca60c169c"
+  },
+  "library": [
+    {
+      "id": "RT/319/DSCR",
+      "set": "RT",
+      "record": 319,
+      "tag": "DSCR",
+      "source_sha256": "1200418c576ddc13bfdd48a97feeaac561bd4267bbba94b9b742429c2d8acfc3",
+      "before_sha256": "144fc8ed1c99a193bd0f452ed61e488db7f73025da323a35c47af5143f4d5934",
+      "text": " A mobile weapon developed by Chimera.\n It is Captain Lowen General's personal machine,\nbuilt to its own unique specifications separate from\nthe New Federation Forces' standard.\n Excelling in quick reflexes, mobility, and power, it\nfavors hit-and-run tactics, fighting while whipping\nabout a mane modeled after a lion's."
+    },
+    {
+      "id": "RT/319/DSC2",
+      "set": "RT",
+      "record": 319,
+      "tag": "DSC2",
+      "source_sha256": "0851dcd751767ffdf2a8543235248412820929569f60b71275c121cf7692fa5f",
+      "before_sha256": "86f9e0b8d870fc8314637ee2b63bff0517ec3a5cd27913e0303741da03cc9807",
+      "text": " A mobile weapon developed by Kaimera.\n It is the personal unit of Captain Lowen General,\nbuilt to a unique standard separate from the New\nFederation military's systems.\n It excels in instantaneous power, mobility, and\nforce, specializes in hit-and-run tactics, and\nfights with its lion-like mane flying wild, exactly\nmatching Lowen's overflowing fighting spirit."
+    },
+    {
+      "id": "RT/320/DSCR",
+      "set": "RT",
+      "record": 320,
+      "tag": "DSCR",
+      "source_sha256": "21eaf0a6783b7d38e925a050574f9505aacb7fed9872faa1c9738156c94adc50",
+      "before_sha256": "ac7dc3e868d56534252be59a9cb8726ef439f9917833d284ffe63606f7663c39",
+      "text": " A mobile weapon developed by Chimera.\n A simplified mass-production version of the Chaos\nLeo. Its onboard autonomous circuitry also reflects\nLowen's data, but it is designed strictly with group\ncombat in mind."
+    },
+    {
+      "id": "RT/320/DSC2",
+      "set": "RT",
+      "record": 320,
+      "tag": "DSC2",
+      "source_sha256": "21eaf0a6783b7d38e925a050574f9505aacb7fed9872faa1c9738156c94adc50",
+      "before_sha256": "ac7dc3e868d56534252be59a9cb8726ef439f9917833d284ffe63606f7663c39",
+      "text": " A mobile weapon developed by Chimera.\n A simplified mass-production version of the Chaos\nLeo. Its onboard autonomous circuitry also reflects\nLowen's data, but it is designed strictly with group\ncombat in mind."
+    },
+    {
+      "id": "PT/410/DSCR",
+      "set": "PT",
+      "record": 410,
+      "tag": "DSCR",
+      "source_sha256": "863a25841978f66b5ddd0734212a68c17bdf20510100bceac3572925aff19398",
+      "before_sha256": "e81628216de70df7d811b12b5dcb75cb1af4718cf7958e43984640ddc79f10e0",
+      "text": " A soldier of the New\nEarth Federation military.\nHe is the captain of\nChimera Second Squad\nunder Edel's direct\ncommand, with the rank of\nlieutenant. He shows his\ntrue worth in rear-area\nmissions such as\nmaintaining public order\nand information warfare.\nBecause he is calm and\ncomposed and never loses\nhis cool demeanor no\nmatter the situation, he\nsometimes gives others a\ncold impression. He and\nLowen are close friends."
+    },
+    {
+      "id": "PT/410/DSC2",
+      "set": "PT",
+      "record": 410,
+      "tag": "DSC2",
+      "source_sha256": "9581c9d0c96f399997abe014a4f2302d2d66e0be829dbe857c0954dcf85353ef",
+      "before_sha256": "e49d4b4a3316eb5a9fab1458300e6786d9dfa1df1c9c7b49679792b9eb6926c1",
+      "text": " A soldier of the New\nEarth Federation Forces.\nHe is the captain of the\nKaimera Second Unit under\nEder's direct command,\nwith the rank of captain.\nHe demonstrates his true\nworth in rear-area\nmissions such as\nmaintaining public order\nand information warfare.\nHe enjoys watching\nsituations fall into chaos\ndue to his own plans and\nopenly states this,\nshowing a malicious side.\nHis calm composure and\ncool demeanor in any\nsituation give others a\ncold impression, but that\nis a pose to hide his\ninner anxiety. He himself\nwishes to live by his\nemotions, and for that\nreason he both hates and\nis strongly drawn to the\nimpetuous Lowen."
+    }
+  ]
+}

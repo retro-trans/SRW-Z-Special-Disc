@@ -53,6 +53,7 @@ def theater_names():
                         else:
                             require(answer and answer['source_sha256']==sha(source),'Theater pilot identity')
                             value=answer['text'];origin=key
+                            if value=='Schran':value='Schlan'
                         encoded=menu_encode(value);require(len(encoded)<20 and not japanese(value) and text(encoded)==value,'Theater name capacity')
                         names.append(dict(bank=bank,scene=scene,side=side,unit=unit,slot=slot,offset=at,
                             pilot_id=pilot,text=value,source_sha256=sha(source),cell_sha256=sha(cell),reused_display_id=origin))

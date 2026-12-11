@@ -1,0 +1,179 @@
+{
+  "version": "0.3.24",
+  "base": "0.3.23",
+  "base_members": {
+    "SLPS_259.20": "7da6da3ad4103a2c141625aeeba07b25017fd3bc63d9f91a929a3ebd6da59c8e",
+    "DATA/COMPDATA.BN": "773c216e5be9cabfe9015c1d3cbfeaf6e7d7819adcb3628e4ccd43694a17531a",
+    "BTL/ST.BIN": "1f117beae4bb6a4b09be8f74e90ccb88382f967174e3a4837be6fa53aca75b22",
+    "DATA/MTVZKNRT.BIN": "5b3f702a398c9f89b5cdd254deb16d9af1deb802ef8a2fd1f9f7e1856f3bcfab",
+    "KURODATA/KVMDATA.BIN": "bc6aff0aba767dfe78b4cba32dfa874f79e713528becdba1de2127279b4021f2",
+    "KURODATA/KVPDATA.BIN": "9d6387df14156dd0d5ac919c28fabcbc26ddd03a3397ca34be458a42888c429e"
+  },
+  "pilots": [
+    {
+      "id": "pilot/753/display",
+      "offset": 145124,
+      "capacity": 21,
+      "source_sha256": "f3e4b806add993f0b68f55f506f023e979171ebc9ff12a4375c7bd7d72809c64",
+      "text": "Schlan",
+      "before_sha256": "377a15b7d3134d0143ee4280a1fd6bd7b0ad60ae6fd57f8544eed6b13522105c"
+    },
+    {
+      "id": "pilot/753/given",
+      "offset": 145168,
+      "capacity": 23,
+      "source_sha256": "f3e4b806add993f0b68f55f506f023e979171ebc9ff12a4375c7bd7d72809c64",
+      "text": "Schlan",
+      "before_sha256": "43e0d4965d5282135ffe91add2c4baf3f17d2f41e1b8496440aaabd41e252a85"
+    },
+    {
+      "id": "pilot/754/display",
+      "offset": 145302,
+      "capacity": 21,
+      "source_sha256": "f3e4b806add993f0b68f55f506f023e979171ebc9ff12a4375c7bd7d72809c64",
+      "text": "Schlan",
+      "before_sha256": "377a15b7d3134d0143ee4280a1fd6bd7b0ad60ae6fd57f8544eed6b13522105c"
+    },
+    {
+      "id": "pilot/754/given",
+      "offset": 145346,
+      "capacity": 23,
+      "source_sha256": "f3e4b806add993f0b68f55f506f023e979171ebc9ff12a4375c7bd7d72809c64",
+      "text": "Schlan",
+      "before_sha256": "43e0d4965d5282135ffe91add2c4baf3f17d2f41e1b8496440aaabd41e252a85"
+    },
+    {
+      "id": "pilot/755/display",
+      "offset": 145480,
+      "capacity": 21,
+      "source_sha256": "f3e4b806add993f0b68f55f506f023e979171ebc9ff12a4375c7bd7d72809c64",
+      "text": "Schlan",
+      "before_sha256": "377a15b7d3134d0143ee4280a1fd6bd7b0ad60ae6fd57f8544eed6b13522105c"
+    },
+    {
+      "id": "pilot/755/given",
+      "offset": 145524,
+      "capacity": 23,
+      "source_sha256": "f3e4b806add993f0b68f55f506f023e979171ebc9ff12a4375c7bd7d72809c64",
+      "text": "Schlan",
+      "before_sha256": "43e0d4965d5282135ffe91add2c4baf3f17d2f41e1b8496440aaabd41e252a85"
+    }
+  ],
+  "theater": [
+    {
+      "bank": 20,
+      "scene": 39,
+      "side": 1,
+      "unit": 3,
+      "slot": 0,
+      "offset": 308860,
+      "pilot_id": 753,
+      "text": "Schlan",
+      "source_sha256": "f3e4b806add993f0b68f55f506f023e979171ebc9ff12a4375c7bd7d72809c64",
+      "capacity": 20,
+      "id": "theater/308860",
+      "before_sha256": "911ea4fb1261710fd1916102270302133e28545b4303273accb0ff41e1d6f418"
+    },
+    {
+      "bank": 20,
+      "scene": 40,
+      "side": 1,
+      "unit": 0,
+      "slot": 0,
+      "offset": 309228,
+      "pilot_id": 753,
+      "text": "Schlan",
+      "source_sha256": "f3e4b806add993f0b68f55f506f023e979171ebc9ff12a4375c7bd7d72809c64",
+      "capacity": 20,
+      "id": "theater/309228",
+      "before_sha256": "911ea4fb1261710fd1916102270302133e28545b4303273accb0ff41e1d6f418"
+    },
+    {
+      "bank": 20,
+      "scene": 41,
+      "side": 1,
+      "unit": 1,
+      "slot": 0,
+      "offset": 309788,
+      "pilot_id": 753,
+      "text": "Schlan",
+      "source_sha256": "f3e4b806add993f0b68f55f506f023e979171ebc9ff12a4375c7bd7d72809c64",
+      "capacity": 20,
+      "id": "theater/309788",
+      "before_sha256": "911ea4fb1261710fd1916102270302133e28545b4303273accb0ff41e1d6f418"
+    },
+    {
+      "bank": 20,
+      "scene": 45,
+      "side": 1,
+      "unit": 3,
+      "slot": 0,
+      "offset": 311900,
+      "pilot_id": 753,
+      "text": "Schlan",
+      "source_sha256": "f3e4b806add993f0b68f55f506f023e979171ebc9ff12a4375c7bd7d72809c64",
+      "capacity": 20,
+      "id": "theater/311900",
+      "before_sha256": "911ea4fb1261710fd1916102270302133e28545b4303273accb0ff41e1d6f418"
+    },
+    {
+      "bank": 20,
+      "scene": 50,
+      "side": 1,
+      "unit": 0,
+      "slot": 0,
+      "offset": 314076,
+      "pilot_id": 754,
+      "text": "Schlan",
+      "source_sha256": "f3e4b806add993f0b68f55f506f023e979171ebc9ff12a4375c7bd7d72809c64",
+      "capacity": 20,
+      "id": "theater/314076",
+      "before_sha256": "911ea4fb1261710fd1916102270302133e28545b4303273accb0ff41e1d6f418"
+    }
+  ],
+  "library": {
+    "id": "RT/321/DSC2",
+    "set": "RT",
+    "record": 321,
+    "tag": "DSC2",
+    "source_sha256": "b87aba9e0d912c4937b12849e8b6b5092b6e6636ff90e3b0fd5b17cd46ab4ab4",
+    "text": " A mobile weapon developed by Kaimera.\n It is the personal unit of Captain Schlan Opel,\nand its design reflects his intentions, taking on a\ndeliberately provocative and malicious appearance.\n It focuses primarily on ranged combat from a\ndistance, and combined with its high mobility, it\nexcels at tactics that unilaterally corner the\nopponent.",
+    "before_sha256": "e671a83333210345aab86be86238667f914ee7ee9294ca700214833b12ff2431"
+  },
+  "skill": {
+    "id": "exe/3a8ec8",
+    "offset": 3837640,
+    "capacity": 8,
+    "text": "Supreme",
+    "before_sha256": "4134f938cdd47c01c627a98c798655129ba4d20669d0a35bed4b14b75b91ebff",
+    "source_sha256": "41f1a51a70d2b91be88d211ab90b3fcc13d2ce3f91858a1d538ca400a92a6271"
+  },
+  "icon": {
+    "page": 133376,
+    "box": [
+      208,
+      64,
+      255,
+      88
+    ],
+    "text": "Combo",
+    "meaning": "Combination attack",
+    "source_sha256": "edeb40e3ce0909548dffa4875041b8e4d7e59200f50ac51dad9ee8698d825347",
+    "sprite_refs": [
+      30,
+      184322
+    ],
+    "layout": {
+      "font_size": 12,
+      "ink_bbox": [
+        2,
+        6,
+        45,
+        18
+      ],
+      "rotation": 0,
+      "pixel_sha256": "f53306252d8da56e19552b049e682be19147f3fa65ac2e79c51f514e85d07524"
+    }
+  },
+  "font_sha256": "e8f4e3baf6cc35fed6fcce3a540e8b39e8f6cda1d22a28f2ec8f526fef7a43f5"
+}

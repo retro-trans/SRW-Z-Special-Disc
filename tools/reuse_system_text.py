@@ -5,7 +5,8 @@ import json
 import re
 import struct
 from library_text import *
-from menu_encoding import menu_encode,TOKENS
+from menu_encoding import TOKENS
+from system_runtime_tokens import encode_system_field
 from reuse_compdata import cstring
 from reuse_compdata import POOL_BASE
 from battle_terms import canonicalize as scoped_names
@@ -21,9 +22,14 @@ def strings(data,areas):
             end=data.find(b'\0',p,hi)
             if end<0:break
             parsed=cstring(data,p)
-            if parsed and japanese(parsed[1]) and len(parsed[1])>=2:
+            if parsed and japanese(parsed[1]) and (len(parsed[1])>=2 or parsed[1]=='極'):
                 cap=end+1-p
                 while (p+cap)%4 and p+cap<hi and data[p+cap]==0:cap+=1
+                # This isolated skill has an eight-byte native allocation.
+                # Other one-character Japanese fields remain excluded.
+                if parsed[1]=='極' and p in (0x3a8ec8,0x3366b8):
+                    require(data[end:p+8]==bytes(p+8-end),'Supreme padding drift')
+                    cap=8
                 yield p,parsed[0],parsed[1],cap
             p=end+1
 
@@ -37,6 +43,10 @@ def build(exe):
         if en and not japanese(en[1]) and en[0]!=raw:answers[raw].add(en[1])
     overrides_file=ROOT/'work/translation/en/system_overrides.json'
     overrides=json.loads(overrides_file.read_text(encoding='utf-8')) if overrides_file.exists() else {}
+    overrides['極']='Supreme'
+    phase_fixes=ROOT/'work/translation/en/public/pilot_squad_phase.json'
+    if phase_fixes.exists():
+        overrides.update({r['id']:r['text'] for r in json.loads(phase_fixes.read_text(encoding='utf-8'))['phase']})
     names=defaultdict(set)
     library=json.loads((ROOT/'work/translation/en/library_complete.json').read_text(encoding='utf-8'))
     for key in TABLES:
@@ -93,7 +103,7 @@ def build(exe):
         if len(opts)!=1:reason='ambiguous' if opts else 'missing'
         else:
             from glossary_terms import canonicalize
-            en=scoped_names(canonicalize(next(iter(opts))),jp,literal_breaks=False);encoded=menu_encode(en)
+            en=scoped_names(canonicalize(next(iter(opts))),jp,literal_breaks=False);encoded=encode_system_field(ident,en)
             if Counter(TOKENS.findall(jp))!=Counter(TOKENS.findall(en)):reason='tokens'
             elif len(encoded)+1>cap and not refs[p+B_BASE] and not pairs[p+B_BASE]:reason='capacity'
         if reason:

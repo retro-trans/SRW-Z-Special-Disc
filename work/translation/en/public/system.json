@@ -10989,14 +10989,14 @@
       "offset": 3929408,
       "capacity": 28,
       "source_sha256": "04d0ff754c66788d1380b122fe2c9c44cfc0fb6d8e2a392558a4943eb375fb83",
-      "text": "Squads that have not acted:"
+      "text": "Squads ready:"
     },
     {
       "id": "exe/3bf560",
       "offset": 3929440,
       "capacity": 16,
       "source_sha256": "aac9fd53c04c4dcd61b551194e053527da10bae5412b718837d49e187db37fe2",
-      "text": " squads left."
+      "text": ""
     },
     {
       "id": "exe/3bf570",
@@ -16534,6 +16534,13 @@
       "capacity": 52,
       "source_sha256": "c52bec93a17f254b93b1960276035857072ef275d12c699f1de6d5c026a24c41",
       "text": "Set up a one-on-one battle and watch the animation."
+    },
+    {
+      "id": "exe/3a8ec8",
+      "offset": 3837640,
+      "capacity": 8,
+      "text": "Supreme",
+      "source_sha256": "41f1a51a70d2b91be88d211ab90b3fcc13d2ce3f91858a1d538ca400a92a6271"
     }
   ]
 }

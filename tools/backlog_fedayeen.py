@@ -1,6 +1,7 @@
 """v0.3.17 component: Back Log ASCII conversion + Fedayeen weapon names.
 
-* Executable: backlog_runtime.apply (six guarded instruction words).
+* Executable: backlog_runtime.apply (guarded instruction words; includes the
+  scrolling-view follow-up added in v0.3.22 when rebuilding).
 * COMPDATA: the two Gabthley weapon-name fields (native フェダーイン・ライフル and
   its 連射 variant) change Fedain -> Fedayeen in place. Each field keeps its
   native capacity (24 and 32 bytes) with zero fill; every other decoded byte

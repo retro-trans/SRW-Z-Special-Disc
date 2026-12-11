@@ -43,8 +43,8 @@ class BacklogRuntimeTest(unittest.TestCase):
         once = run_conv(self.exe, b'A.B 1:2')
         self.assertEqual(run_conv(self.exe, once), once)
 
-    def test_six_words_and_idempotent(self):
-        self.assertEqual(len(self.report['patches']), 6)
+    def test_eight_words_and_idempotent(self):
+        self.assertEqual(len(self.report['patches']), 8)
         again, rep = apply(self.exe)
         self.assertEqual(again, self.exe)
         self.assertEqual(rep['patches'], [])

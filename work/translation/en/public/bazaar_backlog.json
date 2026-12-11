@@ -1,0 +1,376 @@
+{
+  "version": "0.3.22",
+  "base_version": "0.3.21",
+  "heading": "Restore native Japanese title; retain existing English subtitle",
+  "banners": [
+    {
+      "chunk": 1,
+      "offset": 15044,
+      "capacity": 128,
+      "text": "For greater staying power in battle...",
+      "encoded_bytes": 41,
+      "source_sha256": "8972394dcad19a139d53a208d06626144b984168f33b48ac820b1429639f2efc",
+      "context_sha256": "9ac517e8867c5dda3d491ce516206824f1e72d855e47ab9e031b4f7ee8b15c16"
+    },
+    {
+      "chunk": 2,
+      "offset": 18516,
+      "capacity": 128,
+      "text": "The same selection, wherever you go. The supplies you need, guaranteed.",
+      "encoded_bytes": 73,
+      "source_sha256": "7f5abd4a4a390957c96f914b23d2d40af5f2df9dc18ac444415edd58a4049824",
+      "context_sha256": "0370775b8cee0bbaa66bfb5c0913fad1bbb05ea8a3795da158defe5951d3ff94"
+    },
+    {
+      "chunk": 3,
+      "offset": 21876,
+      "capacity": 128,
+      "text": "The same selection, wherever you go. The supplies you need, guaranteed.",
+      "encoded_bytes": 73,
+      "source_sha256": "7f5abd4a4a390957c96f914b23d2d40af5f2df9dc18ac444415edd58a4049824",
+      "context_sha256": "0370775b8cee0bbaa66bfb5c0913fad1bbb05ea8a3795da158defe5951d3ff94"
+    },
+    {
+      "chunk": 4,
+      "offset": 18692,
+      "capacity": 128,
+      "text": "The same selection, wherever you go. The supplies you need, guaranteed.",
+      "encoded_bytes": 73,
+      "source_sha256": "7f5abd4a4a390957c96f914b23d2d40af5f2df9dc18ac444415edd58a4049824",
+      "context_sha256": "0370775b8cee0bbaa66bfb5c0913fad1bbb05ea8a3795da158defe5951d3ff94"
+    },
+    {
+      "chunk": 8,
+      "offset": 17956,
+      "capacity": 128,
+      "text": "For greater staying power in battle...",
+      "encoded_bytes": 41,
+      "source_sha256": "8972394dcad19a139d53a208d06626144b984168f33b48ac820b1429639f2efc",
+      "context_sha256": "9ac517e8867c5dda3d491ce516206824f1e72d855e47ab9e031b4f7ee8b15c16"
+    },
+    {
+      "chunk": 9,
+      "offset": 18900,
+      "capacity": 128,
+      "text": "For greater staying power in battle...",
+      "encoded_bytes": 41,
+      "source_sha256": "8972394dcad19a139d53a208d06626144b984168f33b48ac820b1429639f2efc",
+      "context_sha256": "9ac517e8867c5dda3d491ce516206824f1e72d855e47ab9e031b4f7ee8b15c16"
+    },
+    {
+      "chunk": 13,
+      "offset": 20836,
+      "capacity": 128,
+      "text": "The same selection, wherever you go. The supplies you need, guaranteed.",
+      "encoded_bytes": 73,
+      "source_sha256": "7f5abd4a4a390957c96f914b23d2d40af5f2df9dc18ac444415edd58a4049824",
+      "context_sha256": "0370775b8cee0bbaa66bfb5c0913fad1bbb05ea8a3795da158defe5951d3ff94"
+    },
+    {
+      "chunk": 14,
+      "offset": 20804,
+      "capacity": 128,
+      "text": "The same selection, wherever you go. The supplies you need, guaranteed.",
+      "encoded_bytes": 73,
+      "source_sha256": "7f5abd4a4a390957c96f914b23d2d40af5f2df9dc18ac444415edd58a4049824",
+      "context_sha256": "0370775b8cee0bbaa66bfb5c0913fad1bbb05ea8a3795da158defe5951d3ff94"
+    },
+    {
+      "chunk": 15,
+      "offset": 17428,
+      "capacity": 128,
+      "text": "The same selection, wherever you go. The supplies you need, guaranteed.",
+      "encoded_bytes": 73,
+      "source_sha256": "7f5abd4a4a390957c96f914b23d2d40af5f2df9dc18ac444415edd58a4049824",
+      "context_sha256": "0370775b8cee0bbaa66bfb5c0913fad1bbb05ea8a3795da158defe5951d3ff94"
+    },
+    {
+      "chunk": 18,
+      "offset": 27332,
+      "capacity": 128,
+      "text": "The same selection, wherever you go. The supplies you need, guaranteed.",
+      "encoded_bytes": 73,
+      "source_sha256": "7f5abd4a4a390957c96f914b23d2d40af5f2df9dc18ac444415edd58a4049824",
+      "context_sha256": "0370775b8cee0bbaa66bfb5c0913fad1bbb05ea8a3795da158defe5951d3ff94"
+    },
+    {
+      "chunk": 19,
+      "offset": 17316,
+      "capacity": 128,
+      "text": "The same selection, wherever you go. The supplies you need, guaranteed.",
+      "encoded_bytes": 73,
+      "source_sha256": "7f5abd4a4a390957c96f914b23d2d40af5f2df9dc18ac444415edd58a4049824",
+      "context_sha256": "0370775b8cee0bbaa66bfb5c0913fad1bbb05ea8a3795da158defe5951d3ff94"
+    },
+    {
+      "chunk": 20,
+      "offset": 19300,
+      "capacity": 128,
+      "text": "The same selection, wherever you go. The supplies you need, guaranteed.",
+      "encoded_bytes": 73,
+      "source_sha256": "7f5abd4a4a390957c96f914b23d2d40af5f2df9dc18ac444415edd58a4049824",
+      "context_sha256": "0370775b8cee0bbaa66bfb5c0913fad1bbb05ea8a3795da158defe5951d3ff94"
+    },
+    {
+      "chunk": 25,
+      "offset": 10628,
+      "capacity": 128,
+      "text": "Nearly a year since the world merged! Limited items on sale!",
+      "encoded_bytes": 60,
+      "source_sha256": "27524203b1de07dd5f33f1736c3d35cfac98c7464b51f3eca2da8806042aa8d5",
+      "context_sha256": "29068719af2e39c6481b2affa70aff163856e09cff2d587d6f204d934d0a45e2"
+    },
+    {
+      "chunk": 27,
+      "offset": 9236,
+      "capacity": 128,
+      "text": "Nearly a year since the world merged! Limited items on sale!",
+      "encoded_bytes": 60,
+      "source_sha256": "27524203b1de07dd5f33f1736c3d35cfac98c7464b51f3eca2da8806042aa8d5",
+      "context_sha256": "29068719af2e39c6481b2affa70aff163856e09cff2d587d6f204d934d0a45e2"
+    },
+    {
+      "chunk": 28,
+      "offset": 35092,
+      "capacity": 128,
+      "text": "Nearly a year since the world merged! Limited items on sale!",
+      "encoded_bytes": 60,
+      "source_sha256": "27524203b1de07dd5f33f1736c3d35cfac98c7464b51f3eca2da8806042aa8d5",
+      "context_sha256": "29068719af2e39c6481b2affa70aff163856e09cff2d587d6f204d934d0a45e2"
+    },
+    {
+      "chunk": 39,
+      "offset": 9204,
+      "capacity": 128,
+      "text": "For greater staying power in battle...",
+      "encoded_bytes": 41,
+      "source_sha256": "8972394dcad19a139d53a208d06626144b984168f33b48ac820b1429639f2efc",
+      "context_sha256": "9ac517e8867c5dda3d491ce516206824f1e72d855e47ab9e031b4f7ee8b15c16"
+    },
+    {
+      "chunk": 40,
+      "offset": 8468,
+      "capacity": 128,
+      "text": "Weapon terrain ratings affect damage.",
+      "encoded_bytes": 38,
+      "source_sha256": "e8b56c678b707f46d9a850775644eaa8bb3ff68a1e3f5ab2ff9c31079cbaa063",
+      "context_sha256": "ead03197496aa31d3e30436444600bd762b13253bcba6b61f49b68842a8af5cb"
+    },
+    {
+      "chunk": 41,
+      "offset": 8356,
+      "capacity": 128,
+      "text": "Mobility is the key to a solid defense line.",
+      "encoded_bytes": 45,
+      "source_sha256": "a9f73b05b45b0f2ffe67d23c3fb80f9fcd4b09716c7b8452cc65bcef7568a8ca",
+      "context_sha256": "713de4633636df41dd6211f56eff334e2399d05468e7cc4f577186053a37b596"
+    },
+    {
+      "chunk": 42,
+      "offset": 7732,
+      "capacity": 128,
+      "text": "Use Luck to rake in the cash!",
+      "encoded_bytes": 29,
+      "source_sha256": "ac795e07b7e76c19409606be2f7ce44e7d731e5c54feb1045c503f27486d69c9",
+      "context_sha256": "b5439460d649f4b423d163f77e0a44e69439457e0ab9a159ce8c45f077e92936"
+    },
+    {
+      "chunk": 43,
+      "offset": 7476,
+      "capacity": 128,
+      "text": "Morale matters in everything you do!",
+      "encoded_bytes": 36,
+      "source_sha256": "7aa7eef211f2d4d0e026ff076d4290c772761779973a8f64f5629349ffedc7b0",
+      "context_sha256": "ee8e3fbce66e1a593ec0efe3e584c10265a2b7c2976dbd78868b2c64a31ee8de"
+    },
+    {
+      "chunk": 45,
+      "offset": 13236,
+      "capacity": 128,
+      "text": "For greater staying power in battle...",
+      "encoded_bytes": 41,
+      "source_sha256": "8972394dcad19a139d53a208d06626144b984168f33b48ac820b1429639f2efc",
+      "context_sha256": "9ac517e8867c5dda3d491ce516206824f1e72d855e47ab9e031b4f7ee8b15c16"
+    },
+    {
+      "chunk": 46,
+      "offset": 8964,
+      "capacity": 128,
+      "text": "Weapon terrain ratings affect damage.",
+      "encoded_bytes": 38,
+      "source_sha256": "e8b56c678b707f46d9a850775644eaa8bb3ff68a1e3f5ab2ff9c31079cbaa063",
+      "context_sha256": "ead03197496aa31d3e30436444600bd762b13253bcba6b61f49b68842a8af5cb"
+    },
+    {
+      "chunk": 47,
+      "offset": 8148,
+      "capacity": 128,
+      "text": "Hurry to the front! Mobility decides the battle!",
+      "encoded_bytes": 48,
+      "source_sha256": "f191efcc56e5923f964cfcf7fc9d1b472782db0d609f07470077095912aa9ef9",
+      "context_sha256": "b28d597a6907d9a5bd3cf73c7b098630d89539ca640450b01bc109cff62e760f"
+    },
+    {
+      "chunk": 48,
+      "offset": 9796,
+      "capacity": 128,
+      "text": "Use Luck to rake in the cash!",
+      "encoded_bytes": 29,
+      "source_sha256": "ac795e07b7e76c19409606be2f7ce44e7d731e5c54feb1045c503f27486d69c9",
+      "context_sha256": "b5439460d649f4b423d163f77e0a44e69439457e0ab9a159ce8c45f077e92936"
+    },
+    {
+      "chunk": 51,
+      "offset": 14100,
+      "capacity": 128,
+      "text": "For greater staying power in battle...",
+      "encoded_bytes": 41,
+      "source_sha256": "8972394dcad19a139d53a208d06626144b984168f33b48ac820b1429639f2efc",
+      "context_sha256": "9ac517e8867c5dda3d491ce516206824f1e72d855e47ab9e031b4f7ee8b15c16"
+    },
+    {
+      "chunk": 52,
+      "offset": 9108,
+      "capacity": 128,
+      "text": "Weapon terrain ratings affect damage.",
+      "encoded_bytes": 38,
+      "source_sha256": "e8b56c678b707f46d9a850775644eaa8bb3ff68a1e3f5ab2ff9c31079cbaa063",
+      "context_sha256": "ead03197496aa31d3e30436444600bd762b13253bcba6b61f49b68842a8af5cb"
+    },
+    {
+      "chunk": 53,
+      "offset": 9940,
+      "capacity": 128,
+      "text": "Mobility is the key to a solid defense line.",
+      "encoded_bytes": 45,
+      "source_sha256": "a9f73b05b45b0f2ffe67d23c3fb80f9fcd4b09716c7b8452cc65bcef7568a8ca",
+      "context_sha256": "713de4633636df41dd6211f56eff334e2399d05468e7cc4f577186053a37b596"
+    },
+    {
+      "chunk": 54,
+      "offset": 10468,
+      "capacity": 128,
+      "text": "Don't let money thieves steal your prey!",
+      "encoded_bytes": 40,
+      "source_sha256": "67518d4ccc6eba1e73578c84d3343666252a977fd81ce026454ec72b07050350",
+      "context_sha256": "02a5b707f3daadeba9da158b00c7c2493a1ea5759d324d560ba928ef4725ab1a"
+    },
+    {
+      "chunk": 55,
+      "offset": 10020,
+      "capacity": 128,
+      "text": "Concentrate your forces in the assault team.",
+      "encoded_bytes": 45,
+      "source_sha256": "1a6285fe2032eacb68b40430e51253f4872f9c42795b549c825261a89709509d",
+      "context_sha256": "bca3849b42d806d193490283aa63f73ebe73d0a1ad703839b59c79bc6e830a3c"
+    },
+    {
+      "chunk": 56,
+      "offset": 10484,
+      "capacity": 128,
+      "text": "Tough enemies ahead! Bring your best setup!",
+      "encoded_bytes": 43,
+      "source_sha256": "5e95af26e26445577aabc4147e2ed4fac61eb5ae45d76d4f75cf0a577987e770",
+      "context_sha256": "657da617fd8630c254792da9cd6d25e06c14ff563061d86a1fd0a314e721a9c3"
+    },
+    {
+      "chunk": 60,
+      "offset": 5108,
+      "capacity": 128,
+      "text": "Nearly a year since the world merged! Limited items on sale!",
+      "encoded_bytes": 60,
+      "source_sha256": "27524203b1de07dd5f33f1736c3d35cfac98c7464b51f3eca2da8806042aa8d5",
+      "context_sha256": "29068719af2e39c6481b2affa70aff163856e09cff2d587d6f204d934d0a45e2"
+    },
+    {
+      "chunk": 61,
+      "offset": 5956,
+      "capacity": 128,
+      "text": "Nearly a year since the world merged! Limited items on sale!",
+      "encoded_bytes": 60,
+      "source_sha256": "27524203b1de07dd5f33f1736c3d35cfac98c7464b51f3eca2da8806042aa8d5",
+      "context_sha256": "29068719af2e39c6481b2affa70aff163856e09cff2d587d6f204d934d0a45e2"
+    }
+  ],
+  "runtime": {
+    "popup": {
+      "patches": [
+        {
+          "va": "0x81ec8c",
+          "offset": 3988108,
+          "before": 1006698617,
+          "after": 1006698626
+        },
+        {
+          "va": "0x81ec90",
+          "offset": 3988112,
+          "before": 2688074744,
+          "after": 2688085240
+        },
+        {
+          "va": "0x81ec94",
+          "offset": 3988116,
+          "before": 201647808,
+          "after": 201648488
+        },
+        {
+          "va": "0x81ec9c",
+          "offset": 3988124,
+          "before": 1006698617,
+          "after": 1006698626
+        },
+        {
+          "va": "0x81eca0",
+          "offset": 3988128,
+          "before": 2686501880,
+          "after": 2686512376
+        },
+        {
+          "va": "0x37d97c",
+          "offset": 2614012,
+          "before": 201648488,
+          "after": 203455264
+        },
+        {
+          "va": "0x37eeac",
+          "offset": 2619436,
+          "before": 201648488,
+          "after": 203455264
+        }
+      ],
+      "sites": [
+        "0x37d97c",
+        "0x37eeac"
+      ],
+      "stub": "0x81ec80",
+      "flag": "0x81ecf8"
+    },
+    "backlog": {
+      "converter": "0x81e3f0",
+      "table": "0x81cabc",
+      "hooks": [
+        "0x2263c4",
+        "0x2263d8",
+        "0x225fd0"
+      ],
+      "nops": [
+        "0x2263f0",
+        "0x2263f4",
+        "0x226004"
+      ],
+      "patches": [
+        {
+          "offset": 1206608,
+          "before": 201758096,
+          "after": 203454716
+        },
+        {
+          "offset": 1206660,
+          "before": 2688548864,
+          "after": 0
+        }
+      ],
+      "sha256": "795bb39faf8cebcc4d2dc4366c7976fa09336c98640f835ac06416f3d2cbe3cd"
+    }
+  }
+}

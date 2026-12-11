@@ -80,7 +80,11 @@ def subtitle(raw):
     # Keep the native parallelogram border and the separate orange tail.
     draw.polygon([(58,21),(324,21),(309,44),(43,44)],fill=(0,0,0,0))
     idx[18:47,40:327]=quantize(im.crop((40,18,327,47)),pal)
-    for box,text,size in [((63,21,306,43),'SPECIAL DISC',24),((354,0,506,29),'SPECIAL',25),((356,31,479,62),'DISC',25)]:
+    # The detached words are overlaid on the complete bar by the title menu.
+    # Keep only the complete English subtitle to avoid a second offset copy.
+    idx[0:29,354:506]=0
+    idx[31:62,356:479]=0
+    for box,text,size in [((63,21,306,43),'SPECIAL DISC',24)]:
         x0,y0,x1,y1=box;draw.rectangle((x0,y0,x1-1,y1-1),fill=(0,0,0,0))
         mask=text_layer(text,size,x1-x0-4);x=x0+(x1-x0-mask.width)//2;y=y0+(y1-y0-mask.height)//2
         draw.bitmap((x+1,y+1),mask,fill=(180,60,0,255));draw.bitmap((x,y),mask,fill=(255,205,0,255))

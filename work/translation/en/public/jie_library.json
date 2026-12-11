@@ -1,0 +1,38 @@
+{
+  "version": "0.3.28",
+  "base_members": {
+    "SLPS_259.20": "b3aef0ea785076b20702b4a8a6502fd6b268f1604b8269d72f6586befb7b9bd0",
+    "DATA/MTVZKNRT.BIN": "e7893a3b712674be49a492f05e51f856fc046716c4a21185125ec2285e5dd12a",
+    "DATA/MTVZKNPT.BIN": "e8dc4e2ab2b0e8b8da4a973622df32c8e18ce6a805ebe124a40c5ff53927b19b",
+    "DATA/MTVZKNKW.BIN": "ec425a21d0be27847129f97b4ba412a9d07e73ee881caadb8b4170eca60c169c"
+  },
+  "library": [
+    {
+      "id": "PT/406/DSC2",
+      "set": "PT",
+      "record": 406,
+      "tag": "DSC2",
+      "source_sha256": "ddf2776703017a53576a0c884d53230884100aa168359c9dd536e66592c0739f",
+      "before_sha256": "f71dce14a333b9c733e88d85cbd6cf1efde798b087cf4cd3f46219433349df1b",
+      "text": " A brigadier general of\nthe New Earth Federation\nForces. She began actions\nto bring the entire world\nunder her control, aiming\nto become the 'ruler of\nthe new world.' Her true\nidentity is an artificial\nhuman created by Ji Eder\nBernard to satisfy his\nown desires. Everything\nabout her, from her\nappearance and\npersonality to her\nthoughts and hobbies, was\nset by Ji Eder. Ji Eder\ninstalled the 'Bind Spell,'\nan activation key for\nabsolute obedience, into\nEder, and through it he\ncontrolled her actions\nwhile in the form of Jie.\nEder did not know she\nwas an artificial human\nuntil her final moments,\nand when she learned the\ntruth, she completely lost\nher reason and fell into\na state of rampage."
+    },
+    {
+      "id": "PT/407/DSC2",
+      "set": "PT",
+      "record": 407,
+      "tag": "DSC2",
+      "source_sha256": "9d50588b95781bec2fc9f17ad3d525f53a8e8b2ce250550742ad1258b9ae878f",
+      "before_sha256": "640fa9571c4667a23943faa944a5d2c8f8e98041686efb91e231bfa096c48bb0",
+      "text": " The true form of Doctor\nJie, and the man who\ncreated the artificial\nhuman Eder Bernard. The\nname Ji Eder Bernard is\nalso a convenient alias;\nhis real name exists\nseparately. He has\nsucceeded in the limited\ncontrol of the power of\norigin (Origin Law), and\nuses that power to act\nas his desires dictate.\nHis principle of action is\nthe single phrase, 'If it's\ninteresting, it's good!'\nand he enjoys the\nexistence of the\nmulti-dimensional world\nborn from the temporal\noscillation warheads more\nthan anyone else. Through\nthe application of the\npower of origin, he\nintegrates the abilities\nof multiple selves\nexisting between parallel\nworlds, surpassing\nordinary humans in every\nrespect. He is also freed\nfrom concepts such as\nethics and morality, and\nis driven by desires that\nothers find difficult to\nunderstand, making his\nintentions and actions\nhard to read. The process\nby which he unraveled the\npower of origin remains\nshrouded in mystery."
+    },
+    {
+      "id": "PT/408/DSC2",
+      "set": "PT",
+      "record": 408,
+      "tag": "DSC2",
+      "source_sha256": "860b8f7c7f35b63c7683821ed6f614a62db4103400a9da118bd5a9d3777d2d44",
+      "before_sha256": "2dd1da280f9e16d1c47a50f2dd89b107dbaa5cd4b872cf582fd637186869b7aa",
+      "text": " An elderly scientist\nserving Eder Bernard. His\nspecialties are mechanical\nengineering and temporal\ncontrol technology, and he\ndevelops mobile weapons\nfor Kaimera. He always\noverwhelms those around\nhim with his high tension,\nand he greatly adores\nBrigadier General Eder.\nHis true identity is the\nBlack Charisma, Ji Eder\nBernard, the creator of\nthe artificial human Eder\nBernard. For his own\npleasure, Ji Eder\ndeliberately took the\nform of Jie and served\nunder Eder."
+    }
+  ]
+}

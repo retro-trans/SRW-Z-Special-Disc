@@ -15,3 +15,7 @@ For v0.3.20, packaging uses Retro Trans revision `f006279c029a9d543b775c3eaaa3e6
 Canonical assets are exactly one `BUILD-MANIFEST.json`, all manifest-listed `.xdelta` patches, `VALIDATION.json`, and `SHA256SUMS.txt`. Keep SHA256SUMS.txt limited to the manifest, validation report and patches: the catalog importer downloads only those files before checking it. Versioned README/changelog assets are checked separately using GitHub upload digests. Never overwrite an existing published patch or move its tag; use a new version for changed game bytes. When adding an explicitly requested upgrade route to an unchanged target, preserve existing patch entries and hashes, then update the canonical manifest, validation report, checksums and patch-selection documentation together. `tools/add_upgrade_release.py` prepares this additive v0.3.0-to-v0.3.16 package in a new directory and validates it before upload.
 
 The public translation files support review but intentionally omit original scripts and local build inventories. Historical documentation may name private intermediate files; those files are not included in the Git repository.
+
+## v0.9.0
+
+Use `tools/prepare_release_0_9_0.py --retro-trans <clean-current-checkout> --write` after auditing/committing publication source. This packages the pinned hardware-tested v0.3.54 bytes under the user-requested v0.9.0 version, with original and public-v0.3.20 routes. Use `tools/verify_release_0_9_0.py` for staged/live Automatic checks. See `docs/BUILD_0.9.0.md`; older instructions above describe their respective releases.

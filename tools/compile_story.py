@@ -100,6 +100,9 @@ def targets():
             # keyword-bank entries of the chunk-66 scene are translated with their links;
             # other labels (backgrounds, rooms, groups) stay native pending usage evidence
             text = en if (66 in {o['chunk'] for o in e['occurrences']} and en in link_terms) else None
+            if e['id']=='x_02a2a4b3d2':
+                require(e['source_sha256']=='02a2a4b3d240231b95c36e1a24c2c3e81a871365640914b21724306195f42da9','Noir 7 identity')
+                text='Noir 7'
         elif e['kind'] == 'caption':
             text = caption(en)
         elif e['kind'] == 'condition':

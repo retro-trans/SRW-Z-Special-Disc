@@ -1,5 +1,315 @@
 # Changelog
 
+## 0.9.0 — 2026-12-11 (public hardware-compatible release)
+
+- Publish the exact hardware-tested v0.3.54 image as v0.9.0; no game bytes changed during promotion.
+- Fix PS2 startup by preserving all four native save-size placeholders; retain the corrected ELF packaging and full English runtime.
+- Include the Library boundary fix, Back Log scrolling and Bazaar popup fixes, title subtitle cleanup, Library heading alignment, weapon/skill labels and name corrections developed since public v0.3.20.
+- [Real PS2 testing](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7624752241) confirms title/menu startup, Library, Theater, Battle Viewer, Extra Stage/story mode, Link Data, saving/loading and battle animations. A full playthrough and broader editorial review remain outstanding.
+- Provide a clean Japanese disc patch and a direct upgrade from the exact public v0.3.20 image, with Retro Trans Automatic manifests and validation. Existing diagnostic v0.3.54 users already have the same game image.
+
+## 0.3.54 — 2026-12-11 (startup save-size placeholder repair)
+
+- Trace v0.3.53’s black screen to the native startup search-and-copy routine: translated numeric glyphs removed the full-width-nine tokens, causing a null-destination write.
+- Preserve runtime tokens in all four save-capacity messages. Exactly 20 executable bytes differ from full-English v0.3.29; retain its translation support, matching Library tables and ELF packaging.
+- Add field-specific encoding safeguards and four regression tests, including actual MIPS execution that reproduces the old failure and verifies all corrected substitutions.
+- Build and fully reconstruct original-disc and diagnostic v0.3.53 upgrade xdelta routes; both match the target SHA-256 and size. PCSX2 cold boot reaches the English no-card prompt with 276 KB shown. Navigation/Library testing and physical-console acceptance remain pending.
+
+- Publish `diagnostic-v0.3.54`, verify all four public downloads, and share both patch routes in [issue #1](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7617858542). Keep v0.3.20 as the latest regular release.
+
+## 0.3.53 — 2026-12-10 (no-memory-card message boot diagnostic)
+
+- Record v0.3.52's black-screen report in issue #1. Its four-field group reproduces the startup failure without the checking-card message.
+- Test only the no-memory-card field at file offset 0x3AD220 and restore the three equipment-name fields. The selected allocation changes 44 words / 174 bytes relative to booting v0.3.34.
+- Verify all source bindings, capacities, terminators, disjoint field boundaries and exact reconstruction of v0.3.52/v0.3.34. Preserve code, post-save data, archive tables and external assets.
+- Provide original-disc and v0.3.52 upgrade routes for startup-only testing. The selected message is a hypothesis; no playable hardware fix is claimed.
+
+- Complete image readback and both xdelta reconstructions passed. Original-disc patch: 45,598,013 bytes; v0.3.52 upgrade: 13,228 bytes. Both reconstruct the identical v0.3.53 image. The subsequent hardware report confirms a black screen at boot.
+
+- Publish `diagnostic-v0.3.53`, verify every uploaded and downloaded asset digest/size, and share both patch routes in [issue #1](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7576503353). Keep v0.3.20 as the latest regular release.
+
+## 0.3.52 — 2026-12-09 (four-field complement boot diagnostic)
+
+- Record v0.3.51 reaching the title/menu in issue #1. The checking-memory-card field alone does not reproduce the startup failure in the tested configuration.
+- Test the other four complete fields from failing v0.3.50: three equipment names and the no-card message. Restore the checking-card field. The retained group changes 55 words / 216 bytes relative to booting v0.3.34.
+- Verify source bindings, capacities, terminators, disjointness with v0.3.51 and exact reconstruction of v0.3.50/v0.3.34. Preserve code, post-save data, archive tables and external assets.
+- Provide original-disc and v0.3.51 upgrade routes for startup-only testing. No playable hardware fix is claimed.
+- Complete image readback and both xdelta reconstructions passed. Original-disc patch: 45,598,012 bytes; v0.3.51 upgrade: 13,345 bytes. Both reconstruct the identical v0.3.52 image. The subsequent hardware report confirms a black screen at boot.
+- Publish `diagnostic-v0.3.52`, verify every uploaded digest/size and share both patch routes in [issue #1](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7541280388). Keep v0.3.20 as the latest regular release.
+
+
+## 0.3.51 — 2026-12-09 (checking-memory-card message boot diagnostic)
+
+- Record v0.3.50's black-screen report in issue #1. Its five-field group reproduces the startup failure.
+- Test only the checking-memory-card field at file offset 0x3AD1F0 and restore the other four complete fields. The selected allocation changes 12 words / 46 bytes relative to booting v0.3.34.
+- Verify all source bindings, capacities, terminators, disjoint field boundaries and exact reconstruction of v0.3.50/v0.3.34. Preserve code, post-save data, archive tables and external assets.
+- Provide original-disc and v0.3.50 upgrade routes for startup-only testing. The selected message is a hypothesis; no playable hardware fix is claimed.
+- Complete image readback and both xdelta reconstructions passed. Original-disc patch: 45,597,970 bytes; v0.3.50 upgrade: 13,254 bytes. Both reconstruct the identical v0.3.51 image. The subsequent hardware report confirms title/menu startup only.
+- Publish `diagnostic-v0.3.51`, verify every uploaded digest/size and share both patch routes in [issue #1](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7525065029). Keep v0.3.20 as the latest regular release.
+
+
+## 0.3.50 — 2026-12-08 (5-field inline UI boot diagnostic)
+
+- Record v0.3.49's black-screen report in issue #1. Its nine-field group reproduces the startup failure.
+- Test the first five complete fields of that group by original file offset and restore the other four. The retained group changes 67 words / 262 bytes relative to booting v0.3.34.
+- Verify source hashes, capacities, terminators, disjoint field boundaries and exact reconstruction of v0.3.49/v0.3.34. Preserve code, post-save data, archive tables and external assets.
+- Provide original-disc and v0.3.49 upgrade routes for startup-only testing. No playable hardware fix is claimed.
+- Complete image readback and both xdelta reconstructions passed. Original-disc patch: 45,598,036 bytes; v0.3.49 upgrade: 13,275 bytes. Both reconstruct the identical v0.3.50 image. The subsequent hardware report confirms a black screen at boot.
+- Publish `diagnostic-v0.3.50`, verify every uploaded digest/size and share both patch routes in [issue #1](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7508842025). Keep v0.3.20 as the latest regular release.
+
+
+## 0.3.49 — 2026-12-07 (9-field inline UI boot diagnostic)
+
+- Record v0.3.48's black-screen report in issue #1. Its 17-field group reproduces the startup failure.
+- Test the first nine complete fields of that group by original file offset and restore the other eight. The retained group changes 133 words / 521 bytes relative to booting v0.3.34.
+- Verify source hashes, capacities, terminators, disjoint field boundaries and exact reconstruction of v0.3.48/v0.3.34. Preserve code, post-save data, archive tables and external assets.
+- Provide original-disc and v0.3.48 upgrade routes for startup-only testing. No playable hardware fix is claimed.
+- Complete image readback and both xdelta reconstructions passed. Original-disc patch: 45,598,070 bytes; v0.3.48 upgrade: 13,356 bytes. Both reconstruct the identical v0.3.49 image. The subsequent hardware report confirms a black screen at boot.
+- Publish `diagnostic-v0.3.49`, verify every uploaded digest/size and share both patch routes in [issue #1](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7484004384). Keep v0.3.20 as the latest regular release.
+
+
+## 0.3.48 — 2026-12-07 (17-field inline UI boot diagnostic)
+
+- Record v0.3.47's black-screen report in issue #1. Its 33-field group reproduces the startup failure.
+- Test the first 17 complete fields of that group by original file offset and restore the other 16. The retained group changes 235 words / 916 bytes relative to booting v0.3.34.
+- Verify source hashes, capacities, terminators, disjoint field boundaries and exact reconstruction of v0.3.47/v0.3.34. Preserve code, post-save data, archive tables and external assets.
+- Provide original-disc and v0.3.47 upgrade routes for startup-only testing. No playable hardware fix is claimed.
+- Complete image readback and both xdelta reconstructions passed. Original-disc patch: 45,598,089 bytes; v0.3.47 upgrade: 13,581 bytes. Both reconstruct the identical v0.3.48 image. The subsequent hardware report confirms a black screen at boot.
+- Publish `diagnostic-v0.3.48`, verify every uploaded digest/size and share both patch routes in [issue #1](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7470135311). Keep v0.3.20 as the latest regular release.
+
+
+## 0.3.47 — 2026-12-06 (33-field inline UI boot diagnostic)
+
+- Record v0.3.46's black-screen report in issue #1. Its complementary 65-field group reproduces the startup failure.
+- Test the first 33 complete fields of that group by original file offset and restore the other 32. The retained group changes 503 words / 1,966 bytes relative to booting v0.3.34.
+- Verify source hashes, capacities, terminators, disjoint field boundaries and exact reconstruction of v0.3.46/v0.3.34. Preserve code, post-save data, archive tables and external assets.
+- Provide original-disc and v0.3.46 upgrade routes for startup-only testing. No playable hardware fix is claimed.
+- Complete image readback and both xdelta reconstructions passed. Original-disc patch: 45,598,106 bytes; v0.3.46 upgrade: 14,686 bytes. Both reconstruct the identical v0.3.47 image. The subsequent hardware report confirms a black screen at boot.
+- Publish `diagnostic-v0.3.47`, verify every uploaded digest/size and share both patch routes in [issue #1](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7456775531). Keep v0.3.20 as the latest regular release.
+
+
+## 0.3.46 — 2026-12-06 (complementary 65-field UI boot diagnostic)
+
+- Record v0.3.45 reaching the title/menu in issue #1. Its first 65 fields alone do not reproduce the startup failure in the tested configuration.
+- Test the other 65 complete fields from failing v0.3.44 on booting v0.3.34, restoring the first 65. The selected group changes 1,118 words / 4,363 bytes.
+- Verify source bindings, field boundaries, disjointness with v0.3.45 and exact reconstruction of v0.3.44/v0.3.34. Preserve code, post-save data, archive tables and external assets.
+- Provide original-disc and v0.3.45 upgrade routes for startup-only testing. No playable hardware fix is claimed.
+- Complete image readback and both xdelta reconstructions passed. Original-disc patch: 45,598,169 bytes; v0.3.45 upgrade: 15,916 bytes. Both reconstruct the identical v0.3.46 image. The subsequent hardware report confirms a black screen at boot.
+- Publish `diagnostic-v0.3.46`, verify every uploaded digest/size and share both patch routes in [issue #1](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7450109600). Keep v0.3.20 as the latest regular release.
+
+
+## 0.3.45 — 2026-12-06 (65-field inline UI boot diagnostic)
+
+- Record v0.3.44's black-screen report in issue #1. Its complementary 130-field group reproduces the startup failure.
+- Test the first 65 complete fields of that group by original file offset and restore the other 65. The retained group changes 402 words / 1,519 bytes relative to booting v0.3.34.
+- Verify source hashes, capacities, terminators, disjoint field boundaries and exact reconstruction of v0.3.44/v0.3.34. Preserve code, post-save data, archive tables and external assets.
+- Provide original-disc and v0.3.44 upgrade routes for startup-only testing. No playable hardware fix is claimed.
+- Complete image readback and both xdelta reconstructions passed. Original-disc patch: 45,598,208 bytes; v0.3.44 upgrade: 15,250 bytes. Both reconstruct the identical v0.3.45 image. The subsequent hardware report confirms title/menu startup only.
+- Publish `diagnostic-v0.3.45`, verify every uploaded digest/size and share both patch routes in [issue #1](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7443207209). Keep v0.3.20 as the latest regular release.
+
+
+## 0.3.44 — 2026-12-05 (complementary 130-field UI boot diagnostic)
+
+- Record v0.3.43 reaching the title/menu in issue #1. Its first 130 fields alone do not reproduce the startup failure in the tested configuration.
+- Test the other 130 complete fields from failing v0.3.42 on booting v0.3.34, restoring the first 130. The selected group changes 1,520 words / 5,882 bytes.
+- Verify source bindings, field boundaries, disjointness with v0.3.43 and exact reconstruction of v0.3.42/v0.3.34. Preserve code, post-save data, archive tables and external assets.
+- Provide original-disc and v0.3.43 upgrade routes for startup-only testing. No playable hardware fix is claimed.
+- Complete image readback and both xdelta reconstructions passed. Original-disc patch: 45,598,381 bytes; v0.3.43 upgrade: 18,095 bytes. Both reconstruct the identical v0.3.44 image. The subsequent hardware report confirms a black screen at boot.
+- Publish `diagnostic-v0.3.44`, verify every uploaded digest/size and share both patch routes in [issue #1](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7433953314). Keep v0.3.20 as the latest regular release.
+
+
+## 0.3.43 — 2026-12-04 (130-field inline UI text boot diagnostic)
+
+- Record v0.3.42's black-screen report in issue #1. Its 260-field group reproduces the startup failure.
+- Test the first 130 complete fields by original file offset and restore the other 130. The retained group changes 1,072 words / 4,125 bytes relative to booting v0.3.34.
+- Verify all source hashes, capacities, terminators, disjoint field boundaries and byte-for-byte reconstruction of both controls. Preserve code, post-save data, archive tables and external assets.
+- Provide original-disc and v0.3.42 upgrade routes for startup-only testing. No playable hardware fix is claimed.
+- Complete image readback and both xdelta reconstructions passed. Original-disc patch: 45,597,913 bytes; v0.3.42 upgrade: 15,972 bytes. Both reconstruct the identical v0.3.43 image. The subsequent hardware report confirms title/menu startup only.
+- Publish `diagnostic-v0.3.43`, verify every uploaded digest/size and share both patch routes in [issue #1](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7408669014). Keep v0.3.20 as the latest regular release.
+
+
+## 0.3.42 — 2026-12-04 (260-field inline UI text boot diagnostic)
+
+- Record v0.3.41's black-screen report in issue #1. Its 520-field group reproduces the startup failure.
+- Test the first 260 complete fields by original file offset and restore the other 260. The retained group changes 2,592 words / 10,007 bytes relative to booting v0.3.34.
+- Verify all source hashes, capacities, terminators, disjoint field boundaries and byte-for-byte reconstruction of both controls. Preserve code, post-save data, archive tables and external assets.
+- Provide original-disc and v0.3.41 upgrade routes for startup-only testing. No playable hardware fix is claimed.
+- Complete image readback and both xdelta reconstructions passed. Original-disc patch: 45,598,138 bytes; v0.3.41 upgrade: 17,173 bytes. Both reconstruct the identical v0.3.42 image. The subsequent hardware report confirms a black screen at boot.
+- Publish `diagnostic-v0.3.42`, verify every uploaded digest/size and share both patch routes in [issue #1](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7399328744). Keep v0.3.20 as the latest regular release.
+
+## 0.3.41 — 2026-12-03 (520-field inline UI text boot diagnostic)
+
+- Record v0.3.40's black-screen report in issue #1. Its first 1,039 inline fields reproduce the startup failure.
+- Test the first 520 fields by original file offset, keeping each allocation intact and restoring the other 519 fields. The retained group changes 4,296 words / 16,392 bytes relative to booting v0.3.34.
+- Verify all source hashes, capacities, terminators, disjoint field boundaries and byte-for-byte reconstruction of both controls. Preserve code, post-save data, archive tables and external assets.
+- Provide original-disc and v0.3.40 upgrade routes for startup-only testing. No playable hardware fix is claimed.
+- Complete image readback and both xdelta reconstructions passed. Original-disc patch: 45,597,896 bytes; v0.3.40 upgrade: 16,235 bytes. Both reconstruct the identical v0.3.41 image. The subsequent hardware report confirms a black screen at boot.
+- Publish `diagnostic-v0.3.41`, verify every uploaded digest/size and share both patch routes in [issue #1](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7368149968). Keep v0.3.20 as the latest regular release.
+
+## 0.3.40 — 2026-12-02 (first-half inline UI text boot diagnostic)
+
+- Record v0.3.39's black-screen report in issue #1. Its 2,078 inline fields alone reproduce the startup failure.
+- Test the first 1,039 fields sorted by original file offset, keeping each allocation intact and restoring the other 1,039 fields. The retained half changes 6,302 words / 23,740 bytes relative to booting v0.3.34.
+- Verify all source hashes, capacities, terminators, disjoint field boundaries and byte-for-byte reconstruction of both controls. Preserve code, post-save data, archive tables and external assets.
+- Provide original-disc and v0.3.39 upgrade routes for startup-only testing. No playable hardware fix is claimed.
+- Complete image readback and both xdelta reconstructions passed. Original-disc patch: 45,597,694 bytes; v0.3.39 upgrade: 20,905 bytes. Both reconstruct the identical v0.3.40 image. The subsequent hardware report confirms a black screen at boot.
+- Publish `diagnostic-v0.3.40`, verify every uploaded digest/size and share both patch routes in [issue #1](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7350466665). Keep v0.3.20 as the latest regular release.
+
+## 0.3.39 — 2026-12-02 (inline UI text boot diagnostic)
+
+- Record v0.3.38's successful title/menu startup in issue #1. Its 169-word group alone does not reproduce the failure.
+- Test only 2,078 translated inline text fields (10,141 changed words / 37,659 bytes) on the booting v0.3.34 control. Keep the other 169 UI words and the 277 relocated pointer sites at their original values.
+- Reuse source-bound field checks; verify exact disjoint partitions and byte-for-byte reconstruction of v0.3.37 and v0.3.34. Preserve code, post-save data, archive tables and external assets.
+- Provide original-disc and v0.3.38 upgrade routes for startup-only testing. No playable hardware fix is claimed.
+- Complete image readback and both xdelta reconstructions passed. Original-disc patch: 45,597,149 bytes; v0.3.38 upgrade: 30,779 bytes. Both reconstruct the identical v0.3.39 image. The subsequent hardware report confirms a black screen at boot.
+- Publish `diagnostic-v0.3.39`, verify every uploaded digest/size and share both patch routes in [issue #1](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7344114832). Keep v0.3.20 as the latest regular release.
+
+## 0.3.38 — 2026-12-02 (non-inline-field UI data boot diagnostic)
+
+- Record v0.3.37's black-screen report in issue #1. Its complementary UI data group reproduces the failure without the 277 relocated UI references.
+- Restore 2,078 source-bound inline text allocations (10,141 changed words) and test the remaining 169 changed words/449 bytes on the booting v0.3.34 control. The retained group includes compact glyphs, layout data and other UI edits outside those allocations.
+- Verify source hashes, field capacity/termination, exact disjoint partitions and byte-for-byte reconstruction of both controls. Preserve code, post-save data, archive tables and external assets.
+- Provide original-disc and v0.3.37 upgrade routes for startup-only testing. No playable hardware fix is claimed.
+- Complete image readback and both xdelta reconstructions passed. Original-disc patch: 45,597,998 bytes; v0.3.37 upgrade: 31,456 bytes. Both reconstruct the identical v0.3.38 image. The subsequent hardware report confirms title/menu startup only.
+- Publish `diagnostic-v0.3.38`, verify every uploaded digest/size and share both patch routes in [issue #1](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7339900157). Keep v0.3.20 as the latest regular release.
+
+## 0.3.37 — 2026-12-02 (complementary UI data boot diagnostic)
+
+- Follow up on v0.3.36 reaching the title/menu. Test the other 10,310 UI-group words from v0.3.35 while keeping the 277 relocated pointer sites at v0.3.34 values.
+- Verify both groups are disjoint and compose byte-for-byte to v0.3.35. Preserve code, post-save blocks, archive tables, executable layout and external assets.
+- Explicitly retain and validate the shared Soul name/abbreviation private-glyph cell as part of the exact complement. This is an observed data change, not a confirmed cause.
+- Provide original-disc and v0.3.36 upgrade routes for startup-only testing. Gameplay and the earlier story/Library freezes remain unresolved.
+- Complete image readback and both xdelta reconstructions passed. Original-disc patch: 45,597,121 bytes; v0.3.36 upgrade: 31,299 bytes. Both reconstruct the identical v0.3.37 image. The subsequent hardware report confirms a black screen at boot.
+- Publish `diagnostic-v0.3.37`, verify every uploaded digest/size and share both patch routes in [issue #1](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7333218995). Keep v0.3.20 as the latest regular release.
+
+## 0.3.36 — 2026-12-01 (relocated UI pointer boot diagnostic)
+
+- Hardware follow-up recorded 2026-12-02: [issue #1](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7315036235) confirms the original-disc patch boots to the title/menu. The 277-pointer group alone does not reproduce the startup failure in this configuration; investigate the other 10,310 UI-group words and interactions. Later modes remain unverified.
+
+- Record issue #1's v0.3.35 black-screen failure, following v0.3.34's successful title-menu startup.
+- Isolate 277 relocated UI data pointers on the booting v0.3.34 executable; exclude the other 10,310 UI-group words. Preserve code, inline strings, layout, post-save blocks, archive tables and external assets.
+- Validate 274 UI source bindings and three compact spirit-name bindings, both old/new string targets, archive structure and unchanged protected bytes. Provide original-disc and v0.3.35 upgrade routes for a startup-only test; no playable hardware fix is claimed.
+
+- Complete image readback and both xdelta reconstructions passed. Original-disc patch: 45,598,136 bytes; v0.3.35 upgrade: 31,732 bytes. Both reconstruct the identical v0.3.36 image. The subsequent hardware report confirms title/menu startup only.
+- Publish `diagnostic-v0.3.36`, verify every uploaded digest/size and share both patch routes in [issue #1](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7310562896). Keep v0.3.20 as the latest regular release.
+
+## 0.3.35 — 2026-12-01 (UI-data boot diagnostic)
+
+- Record issue #1's successful v0.3.34 startup: the original-disc patch loads and reaches the title menu without a black screen. This confirms startup only, not gameplay or the story-menu freeze.
+- Add back the 10,587-word non-post-save data group from failing v0.3.33 to booting v0.3.34. This includes UI strings, pointers, compact labels and layout data. Keep the post-save text and scripts together at their v0.3.34 values, excluding 6,166 changed words.
+- Verify all 378 changed post-save text references belong to the protected script span and preserve the scene table. Keep the archive tables, code, memory layout and disc assets from the startup control. Validate archive bindings and provide a startup-only test; no playable fix is claimed.
+- Complete image readback and both xdelta reconstructions passed. Original-disc patch: 45,597,307 bytes; v0.3.34 upgrade: 31,340 bytes. Both reconstruct the same v0.3.35 image; the subsequent hardware test failed at boot.
+- Publish `diagnostic-v0.3.35`, verify all uploaded asset hashes/sizes and share both patch routes in issue #1 with startup-only instructions. v0.3.20 remains the latest regular release.
+
+## 0.3.34 — 2026-12-01 (archive-table boot diagnostic)
+
+- Hardware result: [issue #1](https://github.com/retro-trans/SRW-Z-Special-Disc/issues/1#issuecomment-7304893794) confirms v0.3.34 loads and reaches the title menu without a black screen. Later modes and the story-menu freeze remain unverified.
+- Record issue #1's same-setup comparison: v0.3.33 stays black; the v0.3.31 control boots but freezes when selecting the story menu. The latter is a post-startup symptom in an intentionally incomplete diagnostic.
+- Reduce the executable difference from the booting v0.3.31 control to 1,797 archive-table words, retaining the translated map, reference, Library and narration indexes/sizes. Restore the other 16,753 data words from v0.3.33 to the control values; preserve code, heap reservation, added segment, disc layout and external assets.
+- Verify all 795 Library records, seven reference records and ten narration records by strict decoding, plus every map record extent/header. Keep native UI and post-save data together. This remains a startup diagnostic, not a playable build or a confirmed fix.
+- Complete output readback and both xdelta reconstruction routes passed. Original-disc patch: 45,597,947 bytes; v0.3.33 upgrade: 44,153 bytes. Both reconstruct the same pinned v0.3.34 image; the subsequent hardware test reaches the title menu.
+- Publish `diagnostic-v0.3.34` with verified upload hashes/sizes, instructions and checksums, and share the next boot-only test in issue #1. Keep v0.3.20 as the latest regular release.
+
+## 0.3.33 — 2026-12-01 (native-code boot diagnostic)
+
+- Hardware follow-up: issue #1 reports v0.3.33 still black-screens, while the provided v0.3.31 control boots on the same setup and freezes at story-menu selection. This narrows the initial boot comparison to main executable data and its interactions, rather than the restored instruction edits alone.
+- Record issue #1's v0.3.32 result: still black at startup using USB/exFAT HDD with OPL 1.2.0, Neutrino 1.8.0 and Riptopl 1.0; the unpatched Japanese image runs on that setup. This is not a same-console confirmation of the earlier v0.3.31 boot result.
+- Restore the 134 remaining modified words in the established main-code scan region, excluding the retained heap reservation. Match v0.3.31's code in that region while preserving v0.3.32's translated tables, added segment, file layout and external data.
+- Keep matching Library indexes and verify all 795 records structurally. This is a grouped startup diagnostic, not a playable fix; native code and translated assets can still be incompatible after startup.
+- Full-image readback and both original-disc and v0.3.32-upgrade reconstructions passed for the identical v0.3.33 image. Patches are 45,596,290 and 14,014 bytes respectively; the subsequent hardware test still failed at startup.
+- Add an original-disc route to the unchanged v0.3.31 diagnostic as a same-setup control if v0.3.33 still fails. Its 45,597,942-byte patch reconstructs the pinned v0.3.31 image exactly; its known Library limitation remains.
+- Publish `diagnostic-v0.3.33` with both v0.3.33 routes, the optional v0.3.31 control, instructions and checksums; verify every uploaded digest and size and reply in issue #1 with the test order. v0.3.20 remains the latest regular release.
+
+## 0.3.32 — 2026-11-29 (native-font boot diagnostic)
+
+- Hardware follow-up, 2026-12-01: issue #1 reports that the diagnostic still black-screens with OPL 1.2.0, Neutrino 1.8.0 and Riptopl 1.0 using USB/exFAT HDD. The original Japanese game runs. Reverting the shared font routines alone did not resolve startup on this setup.
+- 2026-11-30: Add an original-Japanese-disc-to-v0.3.32 diagnostic patch (45,596,395 bytes) for issue #1. Complete reconstruction matches the existing v0.3.32 image; hardware testing remains pending.
+- Publish the verified original-disc patch, instructions and checksums as the `diagnostic-v0.3.32` prerelease and share it in issue #1. Keep v0.3.20 as the latest regular release; instructions restrict testing to startup.
+- Record confirmation that the tester's latest Library-freeze report concerns v0.3.31. It boots on OPL/internal drive; the original Library indexes retained by that boot-only diagnostic do not match the translated archives. FAITH is glossary record KW/22, but the tester's exact selected entry remains uncertain.
+- Start from the complete v0.3.29 English image and restore only 16 native font-routine words. Preserve all other English executable changes, Library tables, translated data, memory reservations and file locations.
+- Validate all 795 Library records with the retained English tables. This diagnostic isolates the font changes as a group; rendering can still be incorrect and no playable hardware fix is claimed.
+- Full-image readback and v0.3.29-to-v0.3.32 patch reconstruction passed. The patch is 13,305 bytes; physical-console testing remains pending.
+- Add a direct v0.3.31-to-v0.3.32 diagnostic patch (46,930 bytes). Full reconstruction matches the same v0.3.32 target hash; the existing v0.3.29 route is unchanged.
+
+## 0.3.31 — 2026-11-16 (reserved-memory boot diagnostic)
+
+- Hardware follow-up, 2026-11-29: the tester confirms this version boots but freezes in Library. Its native Library tables fail to locate the translated records; this was a boot-only test with those tables intentionally absent.
+- Follow up on v0.3.30 successfully booting on the tester's OPL/internal-drive setup, with missing text and a Library freeze in that intentionally mixed build.
+- Test the v0.3.29 ELF layout and added English segment with its matching heap reservation, retaining the original main executable payload except the three heap-related words. Keep all translated data and the boot-file location unchanged.
+- This isolates loading/reserved-memory changes from English hooks and translated executable tables. It is a boot-only diagnostic, not a playable release.
+- Full-image readback and v0.3.29-to-v0.3.31 patch reconstruction passed. The patch is 48,642 bytes; physical-console testing remains pending.
+
+## 0.3.30 — 2026-11-16 (boot isolation diagnostic)
+
+- Hardware result: the tester confirms startup succeeds, but reports missing text and a Library freeze. Those later symptoms are consistent with the removed English runtime and Library tables; this diagnostic is not a playable release.
+- Record the tester's confirmation that the unpatched Japanese disc boots using the same OPL/internal-drive setup, while v0.3.29 remains black at startup.
+- Restore the exact Japanese executable in the v0.3.29 boot-file location. Keep translated data, SYSTEM.CNF, VMAP.DAT and all other file locations unchanged. Only the executable extent and its directory size change.
+- Provide a diagnostic upgrade from v0.3.29. This is a startup test, not a playable translation or a public release; English rendering and translated-data compatibility may be broken by the original executable.
+- Complete-image readback and xdelta reconstruction passed. The diagnostic patch is 48,813 bytes; physical-console testing remains pending.
+
+## 0.3.29 — 2026-11-16 (hardware test candidate)
+
+- Hardware follow-up: the user reports the black screen persists with v0.3.29 using OPL from an internal drive. This candidate does not resolve the reported PS2 startup failure; the unpatched Japanese image has not yet been tested on that setup.
+- Investigate the reported PS2 hardware failure in public v0.3.20. Reconstruct its executable from the published patch and verify the complete reconstructed image hash.
+- Move the English ELF segment's file offset from `0x3CB770` to `0x3D0070`, placing it in a fresh loader read block while retaining the required alignment. Preserve all loaded code/data, RAM addresses, entry point, heap and BSS sizes; add zero file padding and relocate the enlarged executable on disc.
+- Reproduce an invalid ring-buffer selection in a model of PS2SDK LOADFILE for both public v0.3.20 and local v0.3.28. The repacked executables pass the model at five read-buffer sizes; the unpatched game passes as a control. Verify lossless unpack/repack and unchanged loaded bytes.
+- Verify the complete candidate image against the planned changes and reconstruct it exactly from the clean-disc patch. Both checks passed.
+- Add a standalone upgrade patch from the exact public v0.3.20 image to v0.3.29. Verify the complete reconstructed output hash and size; no release was published.
+- Retain all v0.3.28 fixes. This addresses a demonstrated loader-model incompatibility, but the reported OPL/internal-drive boot still shows a black screen. No public release is created.
+
+## 0.3.28 — 2026-10-12 (local test candidate)
+
+- Correct Jee to Jie in three encyclopedia descriptions, matching the Jie Babel header and nickname. Preserve the separate Ji Eder name and all other wording.
+- Update the English translation sources and native-gated spelling glossary; rewrap the corrected descriptions to the existing panel width. Retain every v0.3.27 fix and validate all 795 encyclopedia records. Whole-disc comparison and clean-disc patch reconstruction passed. In-game visual verification remains pending.
+
+## 0.3.27 — 2026-10-12 (local test candidate)
+
+- Center Robot Library, Characters and Glossary within the library title bar using the installed English glyph widths. Replace the old byte-count calculation, which pushed Robot Library against the left tip after translation.
+- Preserve the native title-bar center, font size, vertical position, colors and opacity. Keep list entries, sort controls and page indicators unchanged; retain every v0.3.26 fix.
+- Execute the patched heading calculation for all three labels and all opacity states, verify register/memory preservation and reject altered patch preimages. Whole-disc comparison and clean-disc patch reconstruction passed. In-game visual verification remains pending.
+
+## 0.3.26 — 2026-10-12 (local test candidate)
+
+- Correct Lowen's name in six encyclopedia fields: both Chaos Leo descriptions, both descriptions of its mass-production variant, and both Schlan profiles. Standardize Chaos Leo's owner to Captain Lowen General, matching the native rank and existing name header.
+- Bind future spelling corrections to Lowen's native identity, preserving the separate Gravion character Raven. Rewrap corrected text to the encyclopedia panel widths and retain all v0.3.25 fixes.
+- Validate all 795 encyclopedia records and preserve unrelated fields, compressed records and executable data. Whole-disc comparison and clean-disc patch reconstruction passed. In-game verification remains pending.
+
+## 0.3.25 — 2026-10-11 (local test candidate)
+
+- Fix the blank, unresponsive Shurouga encyclopedia entry by updating the terminal compressed-record offset. Repair the same stale end boundary in all three encyclopedia archives and validate all 795 records through their complete start/end tables.
+- Remove the two duplicate Special Disc subtitle word overlays, retaining the complete English subtitle and its original border, tail and palettes.
+- Reword and wrap Garrod's reported line across three lines. Account for the expanded squad-name token when measuring future dialogue instead of measuring `$c` literally.
+- Translate the scripted squad label to Noir 7 and 21 Arid terrain labels across 12 maps, using SRW Z's compact terminology. Recompress the affected maps and verify that terrain names are the only decoded changes.
+- Standardize three encyclopedia description fields to Lancerow Darwell, matching his name header. Retain every v0.3.24 fix. Verify whole-disc changes and clean-disc patch reconstruction; in-game verification remains pending.
+
+## 0.3.24 — 2026-10-11 (local test candidate)
+
+- Correct Schran to Schlan in six pilot display/given-name fields and five Battle Theater speaker fields. Correct the related encyclopedia mention to Schlan Opel and retain the spelling in translation sources and the local glossary.
+- Translate the previously skipped single-character pilot skill as `Supreme`, matching SRW Z, within its eight-byte allocation. Explicitly include this skill in future UI extraction without enabling unrelated single-character strings.
+- Translate the shared combination-attack class sprite as `Combo`, preserving its palette, sampling rectangles and all neighboring artwork.
+- Retain v0.3.22's Back Log scrolling fix and v0.3.23's `Ignore Size`/`Pierce` weapon effects. Verify protected fields and pixels, disc readback and clean-disc patch reconstruction. In-game verification remains pending.
+
+## 0.3.23 — 2026-10-11 (local test candidate)
+
+- Translate the two weapon-effect labels assembled directly by executable instructions: Barrier Pierce displays as `Pierce`, and Ignore Size displays as `Ignore Size`, following SRW Z's accepted compact wording.
+- Change only 12 immediate values. Preserve effect flags, damage behavior, display-field addresses, unaligned stores and all other executable bytes.
+- Execute the effect-selection code for each effect separately, together and absent, including unrelated flag bits; verify text, terminators, adjacent bytes and patch guards. Retain all v0.3.22 fixes and verify the whole image and clean-disc patch reconstruction. In-game visual verification remains pending.
+
+## 0.3.22 — 2026-10-11 (local test candidate)
+
+- Restore the original large Japanese Bazaar heading and its long-vowel stroke, retaining the existing English `-Bazaar-` subtitle and Buy/Sell buttons. The shared heading also appears on the purchase and sale screens.
+- Translate all 32 remaining Japanese Bazaar scrolling-banner fields (11 distinct messages), including the reported shop advertisement. Preserve the three previously translated willpower banners.
+- Fix purchase-confirmation overlap by enabling the SRW Z proportional-width wrapper at the two corresponding popup call sites and relocating its previously unused pointers. Preserve other callers' measurement behavior and native popup controls.
+- Fix the Back Log scrolling view's separate raw-text copy, which v0.3.17 missed. Convert its row before drawing and terminate at the converted length, preserving punctuation and native scrolling limits.
+- Retain v0.3.21's Buran, squad-name and End Phase fixes. Execute machine-code regression tests, verify all stage chunks and protected pixels/bytes, and verify clean-disc patch reconstruction. In-game visual checks remain pending.
+
+## 0.3.21 — 2026-10-10 (local test candidate)
+
+- Correct Buran Blutarch's full and display names in all three pilot records; preserve field capacities and gameplay data.
+- Translate 175 remaining Japanese squad presets (19 distinct names) across 13 stage chunks, preserving squad members, indices and flags. Retain previously translated presets.
+- Fix End Phase text colliding with the dynamic squad count: use `Squads ready:` and remove the redundant suffix while keeping the count and confirmation controls intact.
+- Guard field identities, measure text, verify all stage chunks and protected data, and reconstruct the clean-disc patch. In-game checks remain pending; squad names stored in existing saves may persist.
+
 ## 0.3.20 — 2026-10-10
 
 - Publish the cumulative v0.3.17–v0.3.20 update, with a clean-disc patch and direct upgrades from published v0.3.0 and v0.3.16. Use the SRW Z release-note format and the canonical Retro Trans package.
