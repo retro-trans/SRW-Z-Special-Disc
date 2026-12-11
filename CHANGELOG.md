@@ -9,6 +9,8 @@
 - Provide a clean Japanese disc patch and a direct upgrade from the exact public v0.3.20 image, with Retro Trans Automatic manifests and validation. Existing diagnostic v0.3.54 users already have the same game image.
 - Verify both complete patch reconstructions and actual Retro Trans Automatic recognition/application for original ISO/BIN, public v0.3.20 ISO and the clean supported CHD container; all outputs match the hardware-tested image.
 
+- Publish v0.9.0 as the latest regular release; verify all seven public downloads and both live Automatic routes after the scoped catalog refresh. Preserve diagnostic v0.3.54 and its identical game image.
+
 ## 0.3.54 — 2026-12-11 (startup save-size placeholder repair)
 
 - Trace v0.3.53’s black screen to the native startup search-and-copy routine: translated numeric glyphs removed the full-width-nine tokens, causing a null-destination write.

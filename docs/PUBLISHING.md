@@ -19,3 +19,5 @@ The public translation files support review but intentionally omit original scri
 ## v0.9.0
 
 Use `tools/prepare_release_0_9_0.py --retro-trans <clean-current-checkout> --write` after auditing/committing publication source. This packages the pinned hardware-tested v0.3.54 bytes under the user-requested v0.9.0 version, with original and public-v0.3.20 routes. Use `tools/verify_release_0_9_0.py` for staged/live Automatic checks. See `docs/BUILD_0.9.0.md`; older instructions above describe their respective releases.
+
+Run Automatic verification in an isolated Python 3.10+ environment with the selected Retro Trans checkout installed (including its pinned HTTPS dependencies from `pyproject.toml`). A bare older system Python can perform local patch checks but lacks the application's supported Windows HTTPS runtime. The v0.9.0 live check used an isolated Python 3.11 environment; no TLS checks were disabled.

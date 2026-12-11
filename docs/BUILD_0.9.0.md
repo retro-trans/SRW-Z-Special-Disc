@@ -36,3 +36,13 @@ Both outputs match the hardware-tested SHA-256 above. Target SHA-1 alias: `bfdbd
 ## Automatic prepublication results
 
 All three staged cases passed through the actual Automatic backend: original logical ISO/BIN, exact public v0.3.20 ISO, and the clean single MODE1/2048-track CHD. Each was recognized, selected the expected direct patch, applied and verified the target SHA-256/size. Historical catalog identities were preserved. Receipt: `work/cache/publication/automatic-0.9.0-staged.json`. The CHD case exercised extraction as well as patching.
+
+## Published verification
+
+Published [v0.9.0](https://github.com/retro-trans/SRW-Z-Special-Disc/releases/tag/v0.9.0) as the latest non-prerelease. Annotated tag and manifest pin source commit `e8020c4fefae96cc4de8798954f09864aeb4ae6f`. All seven uploaded asset sizes/digests and streamed public downloads matched the staged bytes; release notes and tag target matched. Receipt: `work/cache/publication/public-verification-0.9.0.json`.
+
+[Scoped catalog refresh](https://github.com/retro-trans/retro-trans-tools/actions/runs/48822311599) succeeded. The live catalog manifest exactly equals the validated package. Both published routes then passed actual Automatic recognition, selection, download, application and output verification: original ISO/BIN and public v0.3.20 ISO. Receipt: `work/cache/publication/automatic-0.9.0-public.json`. The clean CHD conversion/application had already passed the staged test and maps to the identical original-image route.
+
+The first live attempt found a missing HTTPS dependency in the local system-Python test environment before patch application. An isolated Python 3.11 environment with the checkout's pinned dependencies resolved it; both live cases passed afterward with normal TLS verification. No game bytes, release patches or catalog routes changed for this harness repair.
+
+The original diagnostic v0.3.54 release is preserved. Its image is byte-identical to v0.9.0, so those users need no further patch. Full playthrough/editorial limitations remain as documented in the release notes.
